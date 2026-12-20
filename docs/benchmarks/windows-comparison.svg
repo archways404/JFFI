@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="484" viewBox="0 0 864 484" role="img" aria-labelledby="title description">
+<title id="title">Indexing the same folder</title>
+<desc id="description">First scan, Earlier. Median time 1.364 s, peak working set 16.06 MiB, writes 278.50 MiB. First scan, Updated. Median time 0.945 s, peak working set 24.41 MiB, writes 38.72 MiB. Unchanged reindex, Earlier. Median time 1.107 s, peak working set 12.55 MiB, writes 8.44 KiB. Unchanged reindex, Updated. Median time 0.817 s, peak working set 14.46 MiB, writes 8.39 KiB.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">Indexing the same folder</text>
+<text x="836" y="39" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">77,802 entries  ·  12 pairs of runs</text>
+<line x1="431" y1="70" x2="431" y2="327" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="84" text-anchor="start" font-size="18" font-weight="600" fill="#f4f7fc">First scan</text>
+<text x="412" y="84" text-anchor="end" font-size="16" font-weight="450" fill="#aebcd0">Seconds</text>
+<line x1="46" y1="103" x2="46" y2="293" stroke="#2a384a" stroke-width="1"/>
+<text x="46.0" y="315" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">0.4</text>
+<line x1="104" y1="103" x2="104" y2="293" stroke="#2a384a" stroke-width="1"/>
+<text x="104.0" y="315" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">0.8</text>
+<line x1="162" y1="103" x2="162" y2="293" stroke="#2a384a" stroke-width="1"/>
+<text x="162.0" y="315" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">1.2</text>
+<line x1="220" y1="103" x2="220" y2="293" stroke="#2a384a" stroke-width="1"/>
+<text x="220.0" y="315" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">1.6</text>
+<line x1="278" y1="103" x2="278" y2="293" stroke="#2a384a" stroke-width="1"/>
+<text x="278.0" y="315" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">2.0</text>
+<line x1="336" y1="103" x2="336" y2="293" stroke="#2a384a" stroke-width="1"/>
+<text x="336.0" y="315" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">2.4</text>
+<line x1="394" y1="103" x2="394" y2="293" stroke="#2a384a" stroke-width="1"/>
+<text x="394.0" y="315" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">2.8</text>
+<line x1="388.14" y1="110" x2="207.74" y2="110" stroke="#526681" stroke-width="1.8"/>
+<path d="M388.14 105l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="207.74" cy="110" r="4.3" fill="#5ee7ba"/>
+<line x1="184.57" y1="125" x2="123.53" y2="125" stroke="#526681" stroke-width="1.8"/>
+<path d="M184.57 120l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="123.53" cy="125" r="4.3" fill="#5ee7ba"/>
+<line x1="198.62" y1="140" x2="127.96" y2="140" stroke="#526681" stroke-width="1.8"/>
+<path d="M198.62 135l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="127.96" cy="140" r="4.3" fill="#5ee7ba"/>
+<line x1="188.16" y1="155" x2="129.46" y2="155" stroke="#526681" stroke-width="1.8"/>
+<path d="M188.16 150l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="129.46" cy="155" r="4.3" fill="#5ee7ba"/>
+<line x1="196.58" y1="170" x2="127.96" y2="170" stroke="#526681" stroke-width="1.8"/>
+<path d="M196.58 165l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="127.96" cy="170" r="4.3" fill="#5ee7ba"/>
+<line x1="184.4" y1="185" x2="123.94" y2="185" stroke="#526681" stroke-width="1.8"/>
+<path d="M184.4 180l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="123.94" cy="185" r="4.3" fill="#5ee7ba"/>
+<line x1="181.73" y1="200" x2="124.89" y2="200" stroke="#526681" stroke-width="1.8"/>
+<path d="M181.73 195l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="124.89" cy="200" r="4.3" fill="#5ee7ba"/>
+<line x1="183.25" y1="215" x2="125.03" y2="215" stroke="#526681" stroke-width="1.8"/>
+<path d="M183.25 210l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="125.03" cy="215" r="4.3" fill="#5ee7ba"/>
+<line x1="186" y1="230" x2="132.95" y2="230" stroke="#526681" stroke-width="1.8"/>
+<path d="M186.0 225l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="132.95" cy="230" r="4.3" fill="#5ee7ba"/>
+<line x1="185.37" y1="245" x2="121.4" y2="245" stroke="#526681" stroke-width="1.8"/>
+<path d="M185.37 240l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="121.4" cy="245" r="4.3" fill="#5ee7ba"/>
+<line x1="185.5" y1="260" x2="120.64" y2="260" stroke="#526681" stroke-width="1.8"/>
+<path d="M185.5 255l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="120.64" cy="260" r="4.3" fill="#5ee7ba"/>
+<line x1="188.1" y1="275" x2="124.87" y2="275" stroke="#526681" stroke-width="1.8"/>
+<path d="M188.1 270l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="124.87" cy="275" r="4.3" fill="#5ee7ba"/>
+<line x1="28" y1="335" x2="412" y2="335" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="363" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">Medians</text>
+<path d="M207 350l7 7-7 7-7-7Z" fill="#80baff"/>
+<text x="283" y="363" text-anchor="end" font-size="16" font-weight="600" fill="#80baff">Earlier</text>
+<circle cx="319" cy="357" r="6" fill="#5ee7ba"/>
+<text x="412" y="363" text-anchor="end" font-size="16" font-weight="600" fill="#5ee7ba">Updated</text>
+<text x="28" y="395" text-anchor="start" font-size="16" font-weight="500" fill="#f4f7fc">Time</text>
+<text x="28" y="426" text-anchor="start" font-size="16" font-weight="500" fill="#f4f7fc">Peak memory</text>
+<text x="28" y="457" text-anchor="start" font-size="16" font-weight="500" fill="#f4f7fc">Process writes</text>
+<text x="283" y="395" text-anchor="end" font-size="17" font-weight="550" fill="#80baff">1.364 s</text>
+<text x="283" y="426" text-anchor="end" font-size="17" font-weight="550" fill="#80baff">16.06 MiB</text>
+<text x="283" y="457" text-anchor="end" font-size="17" font-weight="550" fill="#80baff">278.50 MiB</text>
+<text x="412" y="395" text-anchor="end" font-size="17" font-weight="550" fill="#5ee7ba">0.945 s</text>
+<text x="412" y="426" text-anchor="end" font-size="17" font-weight="550" fill="#5ee7ba">24.41 MiB</text>
+<text x="412" y="457" text-anchor="end" font-size="17" font-weight="550" fill="#5ee7ba">38.72 MiB</text>
+<text x="452" y="84" text-anchor="start" font-size="18" font-weight="600" fill="#f4f7fc">Unchanged reindex</text>
+<text x="836" y="84" text-anchor="end" font-size="16" font-weight="450" fill="#aebcd0">Seconds</text>
+<line x1="470" y1="103" x2="470" y2="293" stroke="#2a384a" stroke-width="1"/>
+<text x="470.0" y="315" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">0.4</text>
+<line x1="528" y1="103" x2="528" y2="293" stroke="#2a384a" stroke-width="1"/>
+<text x="528.0" y="315" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">0.8</text>
+<line x1="586" y1="103" x2="586" y2="293" stroke="#2a384a" stroke-width="1"/>
+<text x="586.0" y="315" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">1.2</text>
+<line x1="644" y1="103" x2="644" y2="293" stroke="#2a384a" stroke-width="1"/>
+<text x="644.0" y="315" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">1.6</text>
+<line x1="702" y1="103" x2="702" y2="293" stroke="#2a384a" stroke-width="1"/>
+<text x="702.0" y="315" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">2.0</text>
+<line x1="760" y1="103" x2="760" y2="293" stroke="#2a384a" stroke-width="1"/>
+<text x="760.0" y="315" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">2.4</text>
+<line x1="818" y1="103" x2="818" y2="293" stroke="#2a384a" stroke-width="1"/>
+<text x="818.0" y="315" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">2.8</text>
+<line x1="574.53" y1="110" x2="530.19" y2="110" stroke="#526681" stroke-width="1.8"/>
+<path d="M574.53 105l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="530.19" cy="110" r="4.3" fill="#5ee7ba"/>
+<line x1="584.71" y1="125" x2="529.3" y2="125" stroke="#526681" stroke-width="1.8"/>
+<path d="M584.71 120l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="529.3" cy="125" r="4.3" fill="#5ee7ba"/>
+<line x1="572.57" y1="140" x2="532.23" y2="140" stroke="#526681" stroke-width="1.8"/>
+<path d="M572.57 135l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="532.23" cy="140" r="4.3" fill="#5ee7ba"/>
+<line x1="583.15" y1="155" x2="534.79" y2="155" stroke="#526681" stroke-width="1.8"/>
+<path d="M583.15 150l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="534.79" cy="155" r="4.3" fill="#5ee7ba"/>
+<line x1="572.37" y1="170" x2="529.36" y2="170" stroke="#526681" stroke-width="1.8"/>
+<path d="M572.37 165l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="529.36" cy="170" r="4.3" fill="#5ee7ba"/>
+<line x1="573.67" y1="185" x2="531.58" y2="185" stroke="#526681" stroke-width="1.8"/>
+<path d="M573.67 180l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="531.58" cy="185" r="4.3" fill="#5ee7ba"/>
+<line x1="571.55" y1="200" x2="526.61" y2="200" stroke="#526681" stroke-width="1.8"/>
+<path d="M571.55 195l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="526.61" cy="200" r="4.3" fill="#5ee7ba"/>
+<line x1="565.05" y1="215" x2="530.63" y2="215" stroke="#526681" stroke-width="1.8"/>
+<path d="M565.05 210l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="530.63" cy="215" r="4.3" fill="#5ee7ba"/>
+<line x1="584.28" y1="230" x2="533.39" y2="230" stroke="#526681" stroke-width="1.8"/>
+<path d="M584.28 225l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="533.39" cy="230" r="4.3" fill="#5ee7ba"/>
+<line x1="569.22" y1="245" x2="527.44" y2="245" stroke="#526681" stroke-width="1.8"/>
+<path d="M569.22 240l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="527.44" cy="245" r="4.3" fill="#5ee7ba"/>
+<line x1="569.81" y1="260" x2="529.24" y2="260" stroke="#526681" stroke-width="1.8"/>
+<path d="M569.81 255l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="529.24" cy="260" r="4.3" fill="#5ee7ba"/>
+<line x1="570.98" y1="275" x2="532.32" y2="275" stroke="#526681" stroke-width="1.8"/>
+<path d="M570.98 270l5 5-5 5-5-5Z" fill="#80baff"/>
+<circle cx="532.32" cy="275" r="4.3" fill="#5ee7ba"/>
+<line x1="452" y1="335" x2="836" y2="335" stroke="#2a384a" stroke-width="1"/>
+<text x="452" y="363" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">Medians</text>
+<path d="M631 350l7 7-7 7-7-7Z" fill="#80baff"/>
+<text x="707" y="363" text-anchor="end" font-size="16" font-weight="600" fill="#80baff">Earlier</text>
+<circle cx="743" cy="357" r="6" fill="#5ee7ba"/>
+<text x="836" y="363" text-anchor="end" font-size="16" font-weight="600" fill="#5ee7ba">Updated</text>
+<text x="452" y="395" text-anchor="start" font-size="16" font-weight="500" fill="#f4f7fc">Time</text>
+<text x="452" y="426" text-anchor="start" font-size="16" font-weight="500" fill="#f4f7fc">Peak memory</text>
+<text x="452" y="457" text-anchor="start" font-size="16" font-weight="500" fill="#f4f7fc">Process writes</text>
+<text x="707" y="395" text-anchor="end" font-size="17" font-weight="550" fill="#80baff">1.107 s</text>
+<text x="707" y="426" text-anchor="end" font-size="17" font-weight="550" fill="#80baff">12.55 MiB</text>
+<text x="707" y="457" text-anchor="end" font-size="17" font-weight="550" fill="#80baff">8.44 KiB</text>
+<text x="836" y="395" text-anchor="end" font-size="17" font-weight="550" fill="#5ee7ba">0.817 s</text>
+<text x="836" y="426" text-anchor="end" font-size="17" font-weight="550" fill="#5ee7ba">14.46 MiB</text>
+<text x="836" y="457" text-anchor="end" font-size="17" font-weight="550" fill="#5ee7ba">8.39 KiB</text>
+</g>
+</svg>

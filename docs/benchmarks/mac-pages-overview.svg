@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="320" viewBox="0 0 864 320" role="img" aria-labelledby="title description">
+<title id="title">Search within a folder · macOS</title>
+<desc id="description">After 5,000 matches. 101 results · 40 runs · 0–15 ms scale. Median, Previous build 12.4 ms, Median, Optimized 11.0 ms, 95th percentile, Previous build 13.8 ms, 95th percentile, Optimized 12.7 ms. After 18,000 matches. 101 results · 40 runs · 0–1,000 ms scale. Median, Previous build 833.4 ms, Median, Optimized 17.6 ms, 95th percentile, Previous build 993.7 ms, 95th percentile, Optimized 18.8 ms.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">Search within a folder · macOS</text>
+<rect x="519" y="26" width="12" height="12" rx="3" fill="#80baff"/>
+<text x="539" y="38" text-anchor="start" font-size="16" font-weight="500" fill="#f4f7fc">Previous build</text>
+<rect x="691" y="26" width="12" height="12" rx="3" fill="#5ee7ba"/>
+<text x="711" y="38" text-anchor="start" font-size="16" font-weight="500" fill="#f4f7fc">Optimized</text>
+<line x1="28" y1="62" x2="836" y2="62" stroke="#2a384a" stroke-width="1"/>
+<line x1="432" y1="84" x2="432" y2="298" stroke="#2a384a" stroke-width="1"/>
+<g id="deep">
+<text x="28" y="98" text-anchor="start" font-size="19" font-weight="650" fill="#f4f7fc">After 5,000 matches</text>
+<text x="28" y="122" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">101 results · 40 runs · 0–15 ms scale</text>
+<line x1="28" y1="204" x2="404" y2="204" stroke="#2a384a" stroke-width="1"/>
+<line x1="28" y1="239" x2="404" y2="239" stroke="#2a384a" stroke-width="1"/>
+<line x1="28" y1="274" x2="404" y2="274" stroke="#2a384a" stroke-width="1"/>
+<rect x="56" y="187.529000" width="50" height="86.471000" rx="3" fill="#80baff"/>
+<text x="81" y="178" text-anchor="middle" font-size="16" font-weight="650" fill="#f4f7fc">12.4 ms</text>
+<text x="122" y="300" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">Median</text>
+<rect x="138" y="196.797000" width="50" height="77.203000" rx="3" fill="#5ee7ba"/>
+<text x="163" y="187" text-anchor="middle" font-size="16" font-weight="650" fill="#5ee7ba">11.0 ms</text>
+<rect x="244" y="177.071000" width="50" height="96.929000" rx="3" fill="#80baff"/>
+<text x="269" y="167" text-anchor="middle" font-size="16" font-weight="650" fill="#f4f7fc">13.8 ms</text>
+<text x="310" y="300" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">95th percentile</text>
+<rect x="326" y="184.925000" width="50" height="89.075000" rx="3" fill="#5ee7ba"/>
+<text x="351" y="175" text-anchor="middle" font-size="16" font-weight="650" fill="#5ee7ba">12.7 ms</text>
+</g>
+<g id="deep_18k">
+<text x="460" y="98" text-anchor="start" font-size="19" font-weight="650" fill="#f4f7fc">After 18,000 matches</text>
+<text x="460" y="122" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">101 results · 40 runs · 0–1,000 ms scale</text>
+<line x1="460" y1="204" x2="836" y2="204" stroke="#2a384a" stroke-width="1"/>
+<line x1="460" y1="239" x2="836" y2="239" stroke="#2a384a" stroke-width="1"/>
+<line x1="460" y1="274" x2="836" y2="274" stroke="#2a384a" stroke-width="1"/>
+<rect x="488" y="186.497515" width="50" height="87.502485" rx="3" fill="#80baff"/>
+<text x="513" y="176" text-anchor="middle" font-size="16" font-weight="650" fill="#f4f7fc">833.4 ms</text>
+<text x="554" y="300" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">Median</text>
+<rect x="570" y="272.152735" width="50" height="1.847265" rx="3" fill="#5ee7ba"/>
+<text x="595" y="262" text-anchor="middle" font-size="16" font-weight="650" fill="#5ee7ba">17.6 ms</text>
+<rect x="676" y="169.659715" width="50" height="104.340285" rx="3" fill="#80baff"/>
+<text x="701" y="160" text-anchor="middle" font-size="16" font-weight="650" fill="#f4f7fc">993.7 ms</text>
+<text x="742" y="300" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">95th percentile</text>
+<rect x="758" y="272.022850" width="50" height="1.977150" rx="3" fill="#5ee7ba"/>
+<text x="783" y="262" text-anchor="middle" font-size="16" font-weight="650" fill="#5ee7ba">18.8 ms</text>
+</g>
+</g>
+</svg>

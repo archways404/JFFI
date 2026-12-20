@@ -1,0 +1,21 @@
+{
+  "name": "Require JFFI local tests",
+  "target": "branch",
+  "enforcement": "active",
+  "conditions": {
+    "ref_name": {
+      "include": ["refs/heads/main", "refs/heads/master"],
+      "exclude": []
+    }
+  },
+  "rules": [
+    {
+      "type": "required_status_checks",
+      "parameters": {
+        "required_status_checks": [{"context": "JFFI / local tests"}],
+        "strict_required_status_checks_policy": true,
+        "do_not_enforce_on_create": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="287" viewBox="0 0 864 287" role="img" aria-labelledby="title description">
+<title id="title">Filename search on Windows</title>
+<desc id="description">160 searches per running reader. Both comparisons use the same time scale. Median for JFFI · drive index was 3.23 ms against 5.03 ms for Windows Search · prefix. JFFI took 36% less time. 95th percentile for JFFI · drive index was 6.63 ms against 5.66 ms for Windows Search · prefix. JFFI took 17% more time.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">Filename search on Windows</text>
+<text x="836" y="39" text-anchor="end" font-size="17" font-weight="500" fill="#aebcd0">160 searches per running reader</text>
+<line x1="28" y1="62" x2="836" y2="62" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="96" text-anchor="start" font-size="17" font-weight="450" fill="#aebcd0">Shorter is faster</text>
+<line x1="28" y1="220" x2="836" y2="220" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="256" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">JFFI took</text>
+<text x="28" y="141" text-anchor="start" font-size="19" font-weight="600" fill="#5ee7ba">JFFI · drive index</text>
+<text x="28" y="190" text-anchor="start" font-size="19" font-weight="600" fill="#80baff">Windows Search · prefix</text>
+<text x="254" y="96" text-anchor="start" font-size="18" font-weight="600" fill="#f4f7fc">Median</text>
+<text x="254" y="258" text-anchor="start" font-size="24" font-weight="650" fill="#5ee7ba">36% less time</text>
+<rect x="254" y="125" width="170" height="18" rx="4" fill="#233042"/><rect x="254" y="125" width="82.799" height="18" rx="4" fill="#5ee7ba"/>
+<text x="530" y="141" text-anchor="end" font-size="20" font-weight="600" fill="#f4f7fc">3.23 ms</text>
+<rect x="254" y="174" width="170" height="18" rx="4" fill="#233042"/><rect x="254" y="174" width="128.988" height="18" rx="4" fill="#80baff"/>
+<text x="530" y="190" text-anchor="end" font-size="20" font-weight="600" fill="#f4f7fc">5.03 ms</text>
+<text x="560" y="96" text-anchor="start" font-size="18" font-weight="600" fill="#f4f7fc">95th percentile</text>
+<text x="560" y="258" text-anchor="start" font-size="24" font-weight="650" fill="#ffc268">17% more time</text>
+<rect x="560" y="125" width="170" height="18" rx="4" fill="#233042"/><rect x="560" y="125" width="170.000" height="18" rx="4" fill="#5ee7ba"/>
+<text x="836" y="141" text-anchor="end" font-size="20" font-weight="600" fill="#f4f7fc">6.63 ms</text>
+<rect x="560" y="174" width="170" height="18" rx="4" fill="#233042"/><rect x="560" y="174" width="145.099" height="18" rx="4" fill="#80baff"/>
+<text x="836" y="190" text-anchor="end" font-size="20" font-weight="600" fill="#f4f7fc">5.66 ms</text>
+</g>
+</svg>

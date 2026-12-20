@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="309" viewBox="0 0 864 309" role="img" aria-labelledby="title description">
+<title id="title">New files in an open folder</title>
+<desc id="description">JFFI, captures requested at 200 ms. Batches showed 8, 8, 8, 8 names, respectively. Files 4.4, captures requested at 200 ms. Batches showed 1, 8 (long capture), 1, 8 (long capture) names, respectively. File Explorer, captures requested at 200 ms. Batches showed 0, 0, 0, 0 names, respectively. JFFI, captures requested at 850 ms. Batches showed 8, 8, 8, 8 names, respectively. Files 4.4, captures requested at 850 ms. Batches showed 8, 8, 8, 8 names, respectively. File Explorer, captures requested at 850 ms. Batches showed 0, 0, 0, 0 names, respectively. JFFI, captures requested at 2,150 ms. Batches showed 8, 8, 8, 8 names, respectively. Files 4.4, captures requested at 2,150 ms. Batches showed 8, 8, 8, 8 names, respectively. File Explorer, captures requested at 2,150 ms. Batches showed 8, 8, 8, 8 names, respectively. An asterisk marks a capture that took over 500 ms.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">New files in an open folder</text>
+<text x="836" y="39" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">4 batches  ·  8 files each</text>
+<text x="28" y="83" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">Windows app</text>
+<line x1="28" y1="97" x2="836" y2="97" stroke="#2a384a" stroke-width="1"/>
+<line x1="398" y1="108" x2="398" y2="243" stroke="#2a384a" stroke-width="1"/>
+<line x1="622" y1="108" x2="622" y2="243" stroke="#2a384a" stroke-width="1"/>
+<text x="286" y="83" text-anchor="middle" font-size="16" font-weight="500" fill="#aebcd0">Requested at 200 ms</text>
+<text x="28" y="130" text-anchor="start" font-size="18" font-weight="600" fill="#f4f7fc">JFFI</text>
+<rect x="203" y="109" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="220" y="130" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="247" y="109" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="264" y="130" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="291" y="109" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="308" y="130" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="335" y="109" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="352" y="130" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<text x="28" y="180" text-anchor="start" font-size="18" font-weight="600" fill="#f4f7fc">Files 4.4</text>
+<rect x="203" y="159" width="34" height="30" rx="7" fill="#ffc268"/>
+<text x="220" y="180" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">1</text>
+<rect x="247" y="159" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="264" y="180" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8*</text>
+<rect x="291" y="159" width="34" height="30" rx="7" fill="#ffc268"/>
+<text x="308" y="180" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">1</text>
+<rect x="335" y="159" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="352" y="180" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8*</text>
+<text x="28" y="230" text-anchor="start" font-size="18" font-weight="600" fill="#f4f7fc">File Explorer</text>
+<rect x="203" y="209" width="34" height="30" rx="7" fill="#303f53"/>
+<text x="220" y="230" text-anchor="middle" font-size="18" font-weight="650" fill="#f4f7fc">0</text>
+<rect x="247" y="209" width="34" height="30" rx="7" fill="#303f53"/>
+<text x="264" y="230" text-anchor="middle" font-size="18" font-weight="650" fill="#f4f7fc">0</text>
+<rect x="291" y="209" width="34" height="30" rx="7" fill="#303f53"/>
+<text x="308" y="230" text-anchor="middle" font-size="18" font-weight="650" fill="#f4f7fc">0</text>
+<rect x="335" y="209" width="34" height="30" rx="7" fill="#303f53"/>
+<text x="352" y="230" text-anchor="middle" font-size="18" font-weight="650" fill="#f4f7fc">0</text>
+<text x="510" y="83" text-anchor="middle" font-size="16" font-weight="500" fill="#aebcd0">Requested at 850 ms</text>
+<rect x="427" y="109" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="444" y="130" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="471" y="109" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="488" y="130" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="515" y="109" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="532" y="130" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="559" y="109" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="576" y="130" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="427" y="159" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="444" y="180" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="471" y="159" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="488" y="180" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="515" y="159" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="532" y="180" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="559" y="159" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="576" y="180" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="427" y="209" width="34" height="30" rx="7" fill="#303f53"/>
+<text x="444" y="230" text-anchor="middle" font-size="18" font-weight="650" fill="#f4f7fc">0</text>
+<rect x="471" y="209" width="34" height="30" rx="7" fill="#303f53"/>
+<text x="488" y="230" text-anchor="middle" font-size="18" font-weight="650" fill="#f4f7fc">0</text>
+<rect x="515" y="209" width="34" height="30" rx="7" fill="#303f53"/>
+<text x="532" y="230" text-anchor="middle" font-size="18" font-weight="650" fill="#f4f7fc">0</text>
+<rect x="559" y="209" width="34" height="30" rx="7" fill="#303f53"/>
+<text x="576" y="230" text-anchor="middle" font-size="18" font-weight="650" fill="#f4f7fc">0</text>
+<text x="734" y="83" text-anchor="middle" font-size="16" font-weight="500" fill="#aebcd0">Requested at 2,150 ms</text>
+<rect x="651" y="109" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="668" y="130" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="695" y="109" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="712" y="130" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="739" y="109" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="756" y="130" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="783" y="109" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="800" y="130" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="651" y="159" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="668" y="180" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="695" y="159" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="712" y="180" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="739" y="159" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="756" y="180" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="783" y="159" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="800" y="180" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="651" y="209" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="668" y="230" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="695" y="209" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="712" y="230" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="739" y="209" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="756" y="230" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<rect x="783" y="209" width="34" height="30" rx="7" fill="#5ee7ba"/>
+<text x="800" y="230" text-anchor="middle" font-size="18" font-weight="650" fill="#101722">8</text>
+<line x1="28" y1="254" x2="836" y2="254" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="285" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">Each square shows the number of new filenames visible.</text>
+<text x="836" y="285" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">* Capture took over 500 ms</text>
+</g>
+</svg>

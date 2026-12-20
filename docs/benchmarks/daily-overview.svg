@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="516" viewBox="0 0 864 516" role="img" aria-labelledby="title description">
+<title id="title">Time to the first eight filenames</title>
+<desc id="description">Median time to eight names in a window capture. 24 trials per app and task. Filename search. JFFI (indexed) 31.8 ms, File Explorer 851.8 ms, Files suggestions 375.3 ms. 100-file folder. JFFI (indexed) 11.1 ms, JFFI (no index) 12.0 ms, File Explorer 197.3 ms, Files 4.4 541.9 ms. 10,000-file folder. JFFI (indexed) 11.6 ms, JFFI (no index) 24.5 ms, File Explorer 233.6 ms, Files 4.4 437.9 ms. 50,000-file folder. JFFI (indexed) 11.6 ms, JFFI (no index) 75.8 ms, File Explorer 434.2 ms, Files 4.4 433.6 ms.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">Time to the first eight filenames</text>
+<text x="28" y="71" text-anchor="start" font-size="17" font-weight="450" fill="#aebcd0">Windows 11  ·  Median of 24 trials per task</text>
+<g id="task-search">
+<line x1="28" y1="94" x2="412" y2="94" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="126" text-anchor="start" font-size="18" font-weight="650" fill="#f4f7fc">Filename search</text>
+<text x="412" y="126" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">Explorer took 26.8× as long</text>
+<text x="28" y="162" text-anchor="start" font-size="16" font-weight="600" fill="#5ee7ba">JFFI (indexed)</text>
+<rect x="172" y="151" width="156" height="12" rx="4" fill="#233042"/><rect x="172" y="151" width="5.824" height="12" rx="4" fill="#5ee7ba"/>
+<text x="412" y="162" text-anchor="end" font-size="16" font-weight="600" fill="#f4f7fc">31.8 ms</text>
+<text x="28" y="193" text-anchor="start" font-size="16" font-weight="500" fill="#80baff">File Explorer</text>
+<rect x="172" y="182" width="156" height="12" rx="4" fill="#233042"/><rect x="172" y="182" width="156.000" height="12" rx="4" fill="#80baff"/>
+<text x="412" y="193" text-anchor="end" font-size="16" font-weight="600" fill="#f4f7fc">851.8 ms</text>
+<text x="28" y="224" text-anchor="start" font-size="16" font-weight="500" fill="#ffc268">Files suggestions</text>
+<rect x="172" y="213" width="156" height="12" rx="4" fill="#233042"/><rect x="172" y="213" width="68.728" height="12" rx="4" fill="#ffc268"/>
+<text x="412" y="224" text-anchor="end" font-size="16" font-weight="600" fill="#f4f7fc">375.3 ms</text>
+<text x="28" y="255" text-anchor="start" font-size="15" font-weight="450" fill="#aebcd0">JFFI needs an index for filename search.</text>
+</g>
+<g id="task-100">
+<line x1="452" y1="94" x2="836" y2="94" stroke="#2a384a" stroke-width="1"/>
+<text x="452" y="126" text-anchor="start" font-size="18" font-weight="650" fill="#f4f7fc">100-file folder</text>
+<text x="836" y="126" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">Explorer took 17.8× as long</text>
+<text x="452" y="162" text-anchor="start" font-size="16" font-weight="600" fill="#5ee7ba">JFFI (indexed)</text>
+<rect x="596" y="151" width="156" height="12" rx="4" fill="#233042"/><rect x="596" y="151" width="2.032" height="12" rx="4" fill="#5ee7ba"/>
+<text x="836" y="162" text-anchor="end" font-size="16" font-weight="600" fill="#f4f7fc">11.1 ms</text>
+<text x="452" y="193" text-anchor="start" font-size="16" font-weight="500" fill="#c5afff">JFFI (no index)</text>
+<rect x="596" y="182" width="156" height="12" rx="4" fill="#233042"/><rect x="596" y="182" width="2.206" height="12" rx="4" fill="#c5afff"/>
+<text x="836" y="193" text-anchor="end" font-size="16" font-weight="600" fill="#f4f7fc">12.0 ms</text>
+<text x="452" y="224" text-anchor="start" font-size="16" font-weight="500" fill="#80baff">File Explorer</text>
+<rect x="596" y="213" width="156" height="12" rx="4" fill="#233042"/><rect x="596" y="213" width="36.126" height="12" rx="4" fill="#80baff"/>
+<text x="836" y="224" text-anchor="end" font-size="16" font-weight="600" fill="#f4f7fc">197.3 ms</text>
+<text x="452" y="255" text-anchor="start" font-size="16" font-weight="500" fill="#ffc268">Files 4.4</text>
+<rect x="596" y="244" width="156" height="12" rx="4" fill="#233042"/><rect x="596" y="244" width="99.238" height="12" rx="4" fill="#ffc268"/>
+<text x="836" y="255" text-anchor="end" font-size="16" font-weight="600" fill="#f4f7fc">541.9 ms</text>
+</g>
+<g id="task-10000">
+<line x1="28" y1="280" x2="412" y2="280" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="312" text-anchor="start" font-size="18" font-weight="650" fill="#f4f7fc">10,000-file folder</text>
+<text x="412" y="312" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">Explorer took 20.2× as long</text>
+<text x="28" y="348" text-anchor="start" font-size="16" font-weight="600" fill="#5ee7ba">JFFI (indexed)</text>
+<rect x="172" y="337" width="156" height="12" rx="4" fill="#233042"/><rect x="172" y="337" width="2.123" height="12" rx="4" fill="#5ee7ba"/>
+<text x="412" y="348" text-anchor="end" font-size="16" font-weight="600" fill="#f4f7fc">11.6 ms</text>
+<text x="28" y="379" text-anchor="start" font-size="16" font-weight="500" fill="#c5afff">JFFI (no index)</text>
+<rect x="172" y="368" width="156" height="12" rx="4" fill="#233042"/><rect x="172" y="368" width="4.490" height="12" rx="4" fill="#c5afff"/>
+<text x="412" y="379" text-anchor="end" font-size="16" font-weight="600" fill="#f4f7fc">24.5 ms</text>
+<text x="28" y="410" text-anchor="start" font-size="16" font-weight="500" fill="#80baff">File Explorer</text>
+<rect x="172" y="399" width="156" height="12" rx="4" fill="#233042"/><rect x="172" y="399" width="42.787" height="12" rx="4" fill="#80baff"/>
+<text x="412" y="410" text-anchor="end" font-size="16" font-weight="600" fill="#f4f7fc">233.6 ms</text>
+<text x="28" y="441" text-anchor="start" font-size="16" font-weight="500" fill="#ffc268">Files 4.4</text>
+<rect x="172" y="430" width="156" height="12" rx="4" fill="#233042"/><rect x="172" y="430" width="80.193" height="12" rx="4" fill="#ffc268"/>
+<text x="412" y="441" text-anchor="end" font-size="16" font-weight="600" fill="#f4f7fc">437.9 ms</text>
+</g>
+<g id="task-50000">
+<line x1="452" y1="280" x2="836" y2="280" stroke="#2a384a" stroke-width="1"/>
+<text x="452" y="312" text-anchor="start" font-size="18" font-weight="650" fill="#f4f7fc">50,000-file folder</text>
+<text x="836" y="312" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">Explorer took 37.5× as long</text>
+<text x="452" y="348" text-anchor="start" font-size="16" font-weight="600" fill="#5ee7ba">JFFI (indexed)</text>
+<rect x="596" y="337" width="156" height="12" rx="4" fill="#233042"/><rect x="596" y="337" width="2.119" height="12" rx="4" fill="#5ee7ba"/>
+<text x="836" y="348" text-anchor="end" font-size="16" font-weight="600" fill="#f4f7fc">11.6 ms</text>
+<text x="452" y="379" text-anchor="start" font-size="16" font-weight="500" fill="#c5afff">JFFI (no index)</text>
+<rect x="596" y="368" width="156" height="12" rx="4" fill="#233042"/><rect x="596" y="368" width="13.889" height="12" rx="4" fill="#c5afff"/>
+<text x="836" y="379" text-anchor="end" font-size="16" font-weight="600" fill="#f4f7fc">75.8 ms</text>
+<text x="452" y="410" text-anchor="start" font-size="16" font-weight="500" fill="#80baff">File Explorer</text>
+<rect x="596" y="399" width="156" height="12" rx="4" fill="#233042"/><rect x="596" y="399" width="79.511" height="12" rx="4" fill="#80baff"/>
+<text x="836" y="410" text-anchor="end" font-size="16" font-weight="600" fill="#f4f7fc">434.2 ms</text>
+<text x="452" y="441" text-anchor="start" font-size="16" font-weight="500" fill="#ffc268">Files 4.4</text>
+<rect x="596" y="430" width="156" height="12" rx="4" fill="#233042"/><rect x="596" y="430" width="79.409" height="12" rx="4" fill="#ffc268"/>
+<text x="836" y="441" text-anchor="end" font-size="16" font-weight="600" fill="#f4f7fc">433.6 ms</text>
+</g>
+<line x1="28" y1="466" x2="836" y2="466" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="495" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">Same scale throughout. Shorter is faster.</text>
+<text x="836" y="495" text-anchor="end" font-size="16" font-weight="450" fill="#aebcd0">Ratios compare Explorer with indexed JFFI.</text>
+</g>
+</svg>

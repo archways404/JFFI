@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="413" viewBox="0 0 864 413" role="img" aria-labelledby="title description">
+<title id="title">When new files become searchable</title>
+<desc id="description">Batch 1 took JFFI 513 ms, Spotlight 5329 ms, Raycast between 0 and 1385 ms. Batch 2 took JFFI 1018 ms, Spotlight 5013 ms, Raycast between 2343 and 5912 ms. Batch 3 took JFFI 1023 ms, Spotlight 4509 ms, Raycast between 3457 and 8100 ms. Batch 4 took JFFI 770 ms, Spotlight 5283 ms, Raycast between 0 and 2834 ms. Medians were JFFI  0.89 s and Spotlight  5.15 s. JFFI found all files 4.3 s sooner.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">When new files become searchable</text>
+<text x="836" y="39" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">8 files per batch  ·  Seconds</text>
+<circle cx="35" cy="76" r="6" fill="#5ee7ba"/>
+<text x="51" y="82" text-anchor="start" font-size="16" font-weight="600" fill="#5ee7ba">JFFI</text>
+<path d="M135 69l7 7-7 7-7-7Z" fill="#80baff"/>
+<text x="152" y="82" text-anchor="start" font-size="16" font-weight="600" fill="#80baff">Spotlight</text>
+<line x1="260" y1="76" x2="288" y2="76" stroke="#ffc268" stroke-width="3"/><line x1="260" y1="71" x2="260" y2="81" stroke="#ffc268" stroke-width="2"/><line x1="288" y1="71" x2="288" y2="81" stroke="#ffc268" stroke-width="2"/>
+<text x="299" y="82" text-anchor="start" font-size="16" font-weight="600" fill="#ffc268">Raycast observation window</text>
+<text x="836" y="82" text-anchor="end" font-size="15" font-weight="500" fill="#aebcd0">Raycast range</text>
+<line x1="28" y1="99" x2="836" y2="99" stroke="#2a384a" stroke-width="1"/>
+<line x1="119" y1="110" x2="119" y2="306" stroke="#2a384a" stroke-width="1"/>
+<text x="119.0" y="329" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">0s</text>
+<line x1="170.56" y1="110" x2="170.56" y2="306" stroke="#2a384a" stroke-width="1"/>
+<text x="170.56" y="329" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">1s</text>
+<line x1="222.11" y1="110" x2="222.11" y2="306" stroke="#2a384a" stroke-width="1"/>
+<text x="222.11" y="329" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">2s</text>
+<line x1="273.67" y1="110" x2="273.67" y2="306" stroke="#2a384a" stroke-width="1"/>
+<text x="273.67" y="329" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">3s</text>
+<line x1="325.22" y1="110" x2="325.22" y2="306" stroke="#2a384a" stroke-width="1"/>
+<text x="325.22" y="329" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">4s</text>
+<line x1="376.78" y1="110" x2="376.78" y2="306" stroke="#2a384a" stroke-width="1"/>
+<text x="376.78" y="329" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">5s</text>
+<line x1="428.33" y1="110" x2="428.33" y2="306" stroke="#2a384a" stroke-width="1"/>
+<text x="428.33" y="329" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">6s</text>
+<line x1="479.89" y1="110" x2="479.89" y2="306" stroke="#2a384a" stroke-width="1"/>
+<text x="479.89" y="329" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">7s</text>
+<line x1="531.44" y1="110" x2="531.44" y2="306" stroke="#2a384a" stroke-width="1"/>
+<text x="531.44" y="329" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">8s</text>
+<line x1="583" y1="110" x2="583" y2="306" stroke="#2a384a" stroke-width="1"/>
+<text x="583.0" y="329" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">9s</text>
+<text x="28" y="135" text-anchor="start" font-size="16" font-weight="550" fill="#f4f7fc">Batch 1</text>
+<circle cx="145.448" cy="123" r="6" fill="#5ee7ba"/>
+<path d="M393.74 116l7 7-7 7-7-7Z" fill="#80baff"/>
+<line x1="119" y1="138" x2="190.404" y2="138" stroke="#ffc268" stroke-width="3"/><line x1="119" y1="133" x2="119" y2="143" stroke="#ffc268" stroke-width="2"/><line x1="190.404" y1="133" x2="190.404" y2="143" stroke="#ffc268" stroke-width="2"/>
+<text x="836" y="135" text-anchor="end" font-size="17" font-weight="550" fill="#ffc268">0.000 – 1.385 s</text>
+<text x="28" y="186" text-anchor="start" font-size="16" font-weight="550" fill="#f4f7fc">Batch 2</text>
+<circle cx="171.484" cy="174" r="6" fill="#5ee7ba"/>
+<path d="M377.448 167l7 7-7 7-7-7Z" fill="#80baff"/>
+<line x1="239.795" y1="189" x2="423.796" y2="189" stroke="#ffc268" stroke-width="3"/><line x1="239.795" y1="184" x2="239.795" y2="194" stroke="#ffc268" stroke-width="2"/><line x1="423.796" y1="184" x2="423.796" y2="194" stroke="#ffc268" stroke-width="2"/>
+<text x="836" y="186" text-anchor="end" font-size="17" font-weight="550" fill="#ffc268">2.343 – 5.912 s</text>
+<text x="28" y="237" text-anchor="start" font-size="16" font-weight="550" fill="#f4f7fc">Batch 3</text>
+<circle cx="171.741" cy="225" r="6" fill="#5ee7ba"/>
+<path d="M351.464 218l7 7-7 7-7-7Z" fill="#80baff"/>
+<line x1="297.228" y1="240" x2="536.6" y2="240" stroke="#ffc268" stroke-width="3"/><line x1="297.228" y1="235" x2="297.228" y2="245" stroke="#ffc268" stroke-width="2"/><line x1="536.6" y1="235" x2="536.6" y2="245" stroke="#ffc268" stroke-width="2"/>
+<text x="836" y="237" text-anchor="end" font-size="17" font-weight="550" fill="#ffc268">3.457 – 8.100 s</text>
+<text x="28" y="288" text-anchor="start" font-size="16" font-weight="550" fill="#f4f7fc">Batch 4</text>
+<circle cx="158.698" cy="276" r="6" fill="#5ee7ba"/>
+<path d="M391.368 269l7 7-7 7-7-7Z" fill="#80baff"/>
+<line x1="119" y1="291" x2="265.108" y2="291" stroke="#ffc268" stroke-width="3"/><line x1="119" y1="286" x2="119" y2="296" stroke="#ffc268" stroke-width="2"/><line x1="265.108" y1="286" x2="265.108" y2="296" stroke="#ffc268" stroke-width="2"/>
+<text x="836" y="288" text-anchor="end" font-size="17" font-weight="550" fill="#ffc268">0.000 – 2.834 s</text>
+<line x1="28" y1="352" x2="836" y2="352" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="386" text-anchor="start" font-size="17" font-weight="450" fill="#aebcd0">Median</text>
+<text x="136" y="386" text-anchor="start" font-size="19" font-weight="600" fill="#5ee7ba">JFFI  0.89 s</text>
+<text x="312" y="386" text-anchor="start" font-size="19" font-weight="600" fill="#80baff">Spotlight  5.15 s</text>
+<text x="836" y="386" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">JFFI found all files 4.3 s sooner</text>
+</g>
+</svg>

@@ -1,0 +1,58 @@
+name: Prepare pull request
+run-name: 'Prepare PR #${{ inputs.pr }} for ${{ github.ref_name }}'
+
+on:
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Open pull request number targeting the branch selected above
+        type: string
+        required: true
+      delivery:
+        description: Delivery after merge (from-template reads all choices from the PR)
+        type: choice
+        options: [skip, package, draft, beta-package, beta, from-template]
+        default: skip
+        required: true
+      version:
+        description: Version change
+        type: choice
+        options: [keep, patch, minor, major, exact]
+        default: keep
+        required: true
+      exact_version:
+        description: Exact version if selected above (for example 1.2.0)
+        type: string
+      build:
+        description: Build number (auto increments when packaging)
+        type: choice
+        options: [auto, keep, next, exact]
+        default: auto
+        required: true
+      exact_build:
+        description: Exact build number if selected above (1 through 9999)
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: read
+    steps:
+      # Run only the trusted release branch's helper. Never check out PR code here.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.14.11'
+      - name: Record reviewed release choices on the pull request branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -I scripts/github_merge.py

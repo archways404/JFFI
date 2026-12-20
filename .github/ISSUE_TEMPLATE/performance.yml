@@ -1,0 +1,35 @@
+name: Performance report
+description: Report slow navigation, search, indexing, scrolling or excessive resource use.
+title: "[Performance] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Estimates are welcome. Use synthetic data where possible. Remove personal paths, drive names and identifiers.
+        Keep index databases, traces containing filenames and unredacted logs private.
+  - type: input
+    id: build
+    attributes:
+      label: JFFI build and OS version
+      description: Include a previous working version for a regression.
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Hardware and storage
+      description: CPU, memory, GPU, display refresh rate, drive type and filesystem if known.
+  - type: textarea
+    id: scenario
+    attributes:
+      label: What is slow?
+      description: Describe the steps, approximate file count, filters, sorting, index status and whether sync was active.
+    validations:
+      required: true
+  - type: textarea
+    id: measurement
+    attributes:
+      label: What did you observe?
+      description: Include your expected time, observed time or memory use, how you measured it, and whether repeating the action changed the result.
+    validations:
+      required: true

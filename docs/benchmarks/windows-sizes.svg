@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="293" viewBox="0 0 864 293" role="img" aria-labelledby="title description">
+<title id="title">Time to calculate folder size</title>
+<desc id="description">For 16 files, the median was 0.06 ms with JFFI and 0.07 ms by direct walk. For 8,192 files, the median was 1.43 ms with JFFI and 3.31 ms by direct walk. For 64 × 128 files, the median was 1.32 ms with JFFI and 6.28 ms by direct walk.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">Time to calculate folder size</text>
+<text x="836" y="39" text-anchor="end" font-size="17" font-weight="500" fill="#aebcd0">Windows  ·  Median time</text>
+<line x1="28" y1="62" x2="836" y2="62" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="96" text-anchor="start" font-size="17" font-weight="450" fill="#aebcd0">Folder</text>
+<text x="196" y="96" text-anchor="start" font-size="17" font-weight="450" fill="#aebcd0">Shorter is faster</text>
+<text x="534" y="96" text-anchor="end" font-size="17" font-weight="600" fill="#5ee7ba">JFFI</text>
+<text x="664" y="96" text-anchor="end" font-size="17" font-weight="600" fill="#80baff">Direct walk</text>
+<text x="836" y="96" text-anchor="end" font-size="17" font-weight="500" fill="#aebcd0">JFFI took</text>
+<text x="28" y="144" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">16 files</text>
+<rect x="196" y="125" width="222" height="10" rx="4" fill="#233042"/><rect x="196" y="125" width="2.275" height="10" rx="4" fill="#5ee7ba"/>
+<text x="534" y="144" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">0.06 ms</text>
+<rect x="196" y="141" width="222" height="10" rx="4" fill="#233042"/><rect x="196" y="141" width="2.501" height="10" rx="4" fill="#80baff"/>
+<text x="664" y="144" text-anchor="end" font-size="18" font-weight="600" fill="#80baff">0.07 ms</text>
+<text x="836" y="144" text-anchor="end" font-size="18" font-weight="600" fill="#aebcd0">About the same</text>
+<text x="28" y="202" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">8,192 files</text>
+<rect x="196" y="183" width="222" height="10" rx="4" fill="#233042"/><rect x="196" y="183" width="50.690" height="10" rx="4" fill="#5ee7ba"/>
+<text x="534" y="202" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">1.43 ms</text>
+<rect x="196" y="199" width="222" height="10" rx="4" fill="#233042"/><rect x="196" y="199" width="116.982" height="10" rx="4" fill="#80baff"/>
+<text x="664" y="202" text-anchor="end" font-size="18" font-weight="600" fill="#80baff">3.31 ms</text>
+<text x="836" y="202" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">1.9 ms less</text>
+<text x="28" y="260" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">64 × 128 files</text>
+<rect x="196" y="241" width="222" height="10" rx="4" fill="#233042"/><rect x="196" y="241" width="46.672" height="10" rx="4" fill="#5ee7ba"/>
+<text x="534" y="260" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">1.32 ms</text>
+<rect x="196" y="257" width="222" height="10" rx="4" fill="#233042"/><rect x="196" y="257" width="222.000" height="10" rx="4" fill="#80baff"/>
+<text x="664" y="260" text-anchor="end" font-size="18" font-weight="600" fill="#80baff">6.28 ms</text>
+<text x="836" y="260" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">5.0 ms less</text>
+</g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="403" viewBox="0 0 864 403" role="img" aria-labelledby="title description">
+<title id="title">Drive performance on Windows 11</title>
+<desc id="description">Time to index the drive. 2.1 million entries · standard permissions. Run 1, First scan 53.4 s, Run 1, Reindex 15.4 s, Run 2, First scan 53.7 s, Run 2, Reindex 13.8 s, Run 3, First scan 64.1 s, Run 3, Reindex 14.2 s. Whole-drive lookup. 320 warm searches · saved index. Median 1.30 ms, 95th percentile 2.04 ms, Slowest 2.57 ms. Median scan, 54 s. Median lookup, 1.30 ms. While scrolling, 269 FPS.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">Drive performance on Windows 11</text>
+<rect x="519" y="26" width="12" height="12" rx="3" fill="#80baff"/>
+<text x="539" y="38" text-anchor="start" font-size="16" font-weight="500" fill="#f4f7fc">First scan</text>
+<rect x="691" y="26" width="12" height="12" rx="3" fill="#5ee7ba"/>
+<text x="711" y="38" text-anchor="start" font-size="16" font-weight="500" fill="#f4f7fc">Reindex</text>
+<line x1="28" y1="62" x2="836" y2="62" stroke="#2a384a" stroke-width="1"/>
+<line x1="432" y1="84" x2="432" y2="298" stroke="#2a384a" stroke-width="1"/>
+<g id="first-scans">
+<text x="28" y="98" text-anchor="start" font-size="19" font-weight="650" fill="#f4f7fc">Time to index the drive</text>
+<text x="28" y="122" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">2.1 million entries · standard permissions</text>
+<line x1="28" y1="204" x2="404" y2="204" stroke="#2a384a" stroke-width="1"/>
+<line x1="28" y1="239" x2="404" y2="239" stroke="#2a384a" stroke-width="1"/>
+<line x1="28" y1="274" x2="404" y2="274" stroke="#2a384a" stroke-width="1"/>
+<rect x="48.5" y="186.539840" width="33" height="87.460160" rx="3" fill="#80baff"/>
+<text x="65" y="177" text-anchor="middle" font-size="16" font-weight="650" fill="#f4f7fc">53.4 s</text>
+<text x="91" y="300" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">Run 1</text>
+<rect x="99.5" y="248.738898" width="33" height="25.261102" rx="3" fill="#5ee7ba"/>
+<text x="116" y="239" text-anchor="middle" font-size="16" font-weight="650" fill="#5ee7ba">15.4 s</text>
+<rect x="174.5" y="186.065038" width="33" height="87.934962" rx="3" fill="#80baff"/>
+<text x="191" y="176" text-anchor="middle" font-size="16" font-weight="650" fill="#f4f7fc">53.7 s</text>
+<text x="216" y="300" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">Run 2</text>
+<rect x="224.5" y="251.448544" width="33" height="22.551456" rx="3" fill="#5ee7ba"/>
+<text x="241" y="241" text-anchor="middle" font-size="16" font-weight="650" fill="#5ee7ba">13.8 s</text>
+<rect x="299.5" y="169.000000" width="33" height="105.000000" rx="3" fill="#80baff"/>
+<text x="316" y="159" text-anchor="middle" font-size="16" font-weight="650" fill="#f4f7fc">64.1 s</text>
+<text x="341" y="300" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">Run 3</text>
+<rect x="350.5" y="250.731429" width="33" height="23.268571" rx="3" fill="#5ee7ba"/>
+<text x="367" y="241" text-anchor="middle" font-size="16" font-weight="650" fill="#5ee7ba">14.2 s</text>
+</g>
+<g id="drive-search">
+<text x="460" y="98" text-anchor="start" font-size="19" font-weight="650" fill="#f4f7fc">Whole-drive lookup</text>
+<text x="460" y="122" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">320 warm searches · saved index</text>
+<line x1="460" y1="204" x2="836" y2="204" stroke="#2a384a" stroke-width="1"/>
+<line x1="460" y1="239" x2="836" y2="239" stroke="#2a384a" stroke-width="1"/>
+<line x1="460" y1="274" x2="836" y2="274" stroke="#2a384a" stroke-width="1"/>
+<rect x="490" y="220.806338" width="66" height="53.193662" rx="3" fill="#5ee7ba"/>
+<text x="523" y="211" text-anchor="middle" font-size="18" font-weight="650" fill="#5ee7ba">1.30 ms</text>
+<text x="523" y="299" text-anchor="middle" font-size="17" font-weight="550" fill="#5ee7ba">Median</text>
+<rect x="615" y="190.780982" width="66" height="83.219018" rx="3" fill="#80baff"/>
+<text x="648" y="181" text-anchor="middle" font-size="18" font-weight="650" fill="#f4f7fc">2.04 ms</text>
+<text x="648" y="299" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">95th percentile</text>
+<rect x="740" y="169.000000" width="66" height="105.000000" rx="3" fill="#80baff"/>
+<text x="773" y="159" text-anchor="middle" font-size="18" font-weight="650" fill="#f4f7fc">2.57 ms</text>
+<text x="773" y="299" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">Slowest</text>
+</g>
+<line x1="28" y1="320" x2="836" y2="320" stroke="#2a384a" stroke-width="1"/>
+<text x="163" y="357" text-anchor="middle" font-size="24" font-weight="650" fill="#5ee7ba">54 s</text>
+<text x="163" y="381" text-anchor="middle" font-size="16" font-weight="500" fill="#aebcd0">Median scan</text>
+<text x="432" y="357" text-anchor="middle" font-size="24" font-weight="650" fill="#5ee7ba">1.30 ms</text>
+<text x="432" y="381" text-anchor="middle" font-size="16" font-weight="500" fill="#aebcd0">Median lookup</text>
+<text x="701" y="357" text-anchor="middle" font-size="24" font-weight="650" fill="#5ee7ba">269 FPS</text>
+<text x="701" y="381" text-anchor="middle" font-size="16" font-weight="500" fill="#aebcd0">While scrolling</text>
+</g>
+</svg>

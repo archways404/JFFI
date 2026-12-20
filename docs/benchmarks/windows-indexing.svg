@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="360" viewBox="0 0 864 360" role="img" aria-labelledby="title description">
+<title id="title">Indexing the Windows drive</title>
+<desc id="description">Earlier run 1 processed 2,083,295 entries in 152.393 seconds and recorded 1,127 skips. Earlier run 2 processed 2,091,866 entries in 127.923 seconds and recorded 1,127 skips. Earlier run 3 processed 2,091,889 entries in 110.778 seconds and recorded 1,127 skips. Updated run 1 processed 2,108,054 entries in 52.238 seconds and recorded 1,127 skips. Updated run 2 processed 2,108,052 entries in 55.562 seconds and recorded 1,127 skips. Updated run 3 processed 2,108,053 entries in 51.108 seconds and recorded 1,127 skips. Reindex run 1 processed 2,108,052 entries in 12.574 seconds and recorded 1,127 skips. Reindex run 2 processed 2,108,055 entries in 14.158 seconds and recorded 1,127 skips. Reindex run 3 processed 2,108,055 entries in 13.677 seconds and recorded 1,127 skips.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">Indexing the Windows drive</text>
+<text x="836" y="39" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">NTFS  ·  Standard permissions</text>
+<line x1="456" y1="71" x2="456" y2="288" stroke="#2a384a" stroke-width="1"/>
+<text x="478" y="92" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">Run</text>
+<path d="M534 79l7 7-7 7-7-7Z" fill="#80baff"/>
+<text x="606" y="92" text-anchor="end" font-size="16" font-weight="600" fill="#80baff">Earlier</text>
+<circle cx="634" cy="86" r="6" fill="#5ee7ba"/>
+<text x="716" y="92" text-anchor="end" font-size="16" font-weight="600" fill="#5ee7ba">Updated</text>
+<rect x="750.5" y="80.5" width="11" height="11" rx="1" fill="#ffc268"/>
+<text x="836" y="92" text-anchor="end" font-size="16" font-weight="600" fill="#ffc268">Reindex</text>
+<line x1="478" y1="106" x2="836" y2="106" stroke="#2a384a" stroke-width="1"/>
+<line x1="478" y1="233" x2="836" y2="233" stroke="#2a384a" stroke-width="1"/>
+<text x="478" y="264" text-anchor="start" font-size="16" font-weight="600" fill="#f4f7fc">Median</text>
+<line x1="76" y1="264" x2="430" y2="264" stroke="#2a384a" stroke-width="1"/>
+<text x="61" y="269.0" text-anchor="end" font-size="14" font-weight="450" fill="#aebcd0">0</text>
+<line x1="76" y1="228.8" x2="430" y2="228.8" stroke="#2a384a" stroke-width="1"/>
+<text x="61" y="233.8" text-anchor="end" font-size="14" font-weight="450" fill="#aebcd0">0.5M</text>
+<line x1="76" y1="193.6" x2="430" y2="193.6" stroke="#2a384a" stroke-width="1"/>
+<text x="61" y="198.6" text-anchor="end" font-size="14" font-weight="450" fill="#aebcd0">1M</text>
+<line x1="76" y1="158.4" x2="430" y2="158.4" stroke="#2a384a" stroke-width="1"/>
+<text x="61" y="163.4" text-anchor="end" font-size="14" font-weight="450" fill="#aebcd0">1.5M</text>
+<line x1="76" y1="123.2" x2="430" y2="123.2" stroke="#2a384a" stroke-width="1"/>
+<text x="61" y="128.2" text-anchor="end" font-size="14" font-weight="450" fill="#aebcd0">2M</text>
+<line x1="76" y1="88" x2="430" y2="88" stroke="#2a384a" stroke-width="1"/>
+<text x="61" y="93.0" text-anchor="end" font-size="14" font-weight="450" fill="#aebcd0">2.5M</text>
+<text x="76.0" y="286" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">0:00</text>
+<text x="135.0" y="286" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">0:30</text>
+<text x="194.0" y="286" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">1:00</text>
+<text x="253.0" y="286" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">1:30</text>
+<text x="312.0" y="286" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">2:00</text>
+<text x="371.0" y="286" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">2:30</text>
+<text x="430.0" y="286" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">3:00</text>
+<polyline points="76.0,264.0 80.12,259.85 84.05,256.92 88.25,252.39 92.5,248.96 96.78,246.07 101.11,243.08 105.19,238.47 109.47,232.6 113.5,229.59 117.76,228.4 122.15,225.33 126.48,221.81 130.47,217.7 134.64,213.33 138.88,210.79 143.51,208.48 148.66,206.17 153.07,202.5 157.38,200.04 161.68,197.76 165.71,196.39 169.73,194.02 173.68,192.77 177.97,191.34 182.73,189.89 188.62,188.6 192.83,186.29 197.14,184.69 201.35,183.0 205.91,180.93 210.73,178.65 215.16,177.62 219.34,176.33 223.41,172.87 227.37,171.27 231.59,169.79 235.83,168.33 241.9,166.69 245.96,164.39 250.37,161.09 254.65,158.18 259.08,155.16 263.24,152.27 267.37,149.75 272.51,148.24 277.01,145.93 281.5,144.53 285.8,143.48 290.11,142.22 294.39,140.96 298.77,139.7 303.18,138.62 307.52,137.75 311.94,136.38 316.44,134.93 320.84,133.75 326.64,132.72 331.47,130.79 336.0,129.35 340.19,128.52 344.61,127.23 349.03,126.14 353.75,124.85 358.27,123.01 362.73,121.77 367.08,120.23 373.3,118.44 375.71,117.34" fill="none" stroke="#80baff" stroke-width="2.4" stroke-opacity="0.8" stroke-linejoin="round"/>
+<path d="M375.71 110.34l7 7-7 7-7-7Z" fill="#80baff"/>
+<text x="606" y="135" text-anchor="end" font-size="18" font-weight="550" fill="#80baff">2:32.4</text>
+<text x="478" y="135" text-anchor="start" font-size="17" font-weight="450" fill="#f4f7fc">1</text>
+<polyline points="76.0,264.0 80.23,256.92 84.2,252.47 88.22,249.1 92.55,245.86 96.49,243.1 101.2,240.77 105.18,236.67 109.98,233.86 114.61,231.55 122.29,229.24 126.48,226.93 130.87,224.63 134.87,220.92 138.87,218.26 142.85,215.7 146.9,213.42 150.93,211.39 154.92,209.6 158.86,207.69 164.5,206.17 168.59,203.86 172.88,201.03 177.67,199.25 182.8,196.94 187.17,193.87 191.22,192.33 195.85,190.02 200.16,187.33 207.71,185.41 212.45,180.79 216.68,176.32 221.73,173.88 225.89,171.57 230.0,169.26 234.0,166.96 237.96,162.67 242.11,160.72 246.12,158.1 250.36,156.67 254.78,155.42 259.06,153.12 263.4,150.03 267.38,146.19 271.69,142.09 277.81,139.27 283.02,136.97 287.28,134.66 291.62,131.87 295.98,129.29 300.2,126.5 304.24,125.43 308.23,122.71 317.51,120.82 322.08,118.51 327.58,116.73" fill="none" stroke="#80baff" stroke-width="2.4" stroke-opacity="0.8" stroke-linejoin="round"/>
+<path d="M327.58 109.73l7 7-7 7-7-7Z" fill="#80baff"/>
+<text x="606" y="175" text-anchor="end" font-size="18" font-weight="550" fill="#80baff">2:07.9</text>
+<text x="478" y="175" text-anchor="start" font-size="17" font-weight="450" fill="#f4f7fc">2</text>
+<polyline points="76.0,264.0 80.24,257.2 84.7,250.0 88.94,245.82 92.9,243.08 97.04,239.13 101.65,233.86 105.75,231.55 113.46,229.24 117.82,225.94 122.51,222.31 126.6,218.45 131.08,215.4 135.83,213.09 141.13,210.79 145.07,207.96 150.58,206.17 154.98,202.91 159.05,198.76 163.42,195.39 168.56,192.33 173.65,190.02 178.21,187.71 184.96,185.41 188.95,181.5 193.21,177.08 197.79,173.88 202.07,170.59 206.14,167.57 210.54,165.36 218.93,162.34 223.25,157.73 227.43,154.43 231.84,151.15 235.86,148.5 239.88,144.55 244.38,141.58 250.87,139.27 255.45,136.97 260.17,134.66 264.47,132.35 269.03,130.05 273.34,127.74 278.1,123.13 285.31,120.82 289.73,118.0 293.86,116.73" fill="none" stroke="#80baff" stroke-width="2.4" stroke-opacity="0.8" stroke-linejoin="round"/>
+<path d="M293.86 109.73l7 7-7 7-7-7Z" fill="#80baff"/>
+<text x="606" y="215" text-anchor="end" font-size="18" font-weight="550" fill="#80baff">1:50.8</text>
+<text x="478" y="215" text-anchor="start" font-size="17" font-weight="450" fill="#f4f7fc">3</text>
+<text x="606" y="265" text-anchor="end" font-size="18" font-weight="650" fill="#80baff">2:07.9</text>
+<polyline points="76.0,264.0 80.0,252.3 85.04,243.08 89.48,233.86 95.23,229.24 100.69,220.01 104.76,213.09 111.95,206.17 116.83,196.94 121.44,190.02 127.24,185.41 132.53,176.18 136.77,169.25 141.62,166.96 146.26,160.04 150.89,153.11 155.18,148.5 159.75,139.27 164.42,132.35 170.12,127.74 174.72,118.51 178.73,115.59" fill="none" stroke="#5ee7ba" stroke-width="2.4" stroke-opacity="0.8" stroke-linejoin="round"/>
+<circle cx="178.73" cy="115.59" r="6" fill="#5ee7ba"/>
+<text x="716" y="135" text-anchor="end" font-size="18" font-weight="550" fill="#5ee7ba">0:52.2</text>
+<polyline points="76.0,264.0 80.9,254.62 85.57,247.69 91.53,240.77 96.57,231.55 102.79,229.24 107.77,220.01 111.96,215.4 116.14,210.78 121.94,206.17 126.97,196.94 132.12,190.02 137.49,185.41 141.62,178.49 146.26,171.57 152.27,166.96 157.36,157.73 161.76,148.5 166.36,143.89 170.67,136.97 175.29,127.74 179.37,120.82 185.27,115.59" fill="none" stroke="#5ee7ba" stroke-width="2.4" stroke-opacity="0.8" stroke-linejoin="round"/>
+<circle cx="185.27" cy="115.59" r="6" fill="#5ee7ba"/>
+<text x="716" y="175" text-anchor="end" font-size="18" font-weight="550" fill="#5ee7ba">0:55.6</text>
+<polyline points="76.0,264.0 80.28,252.3 84.93,243.08 90.45,231.55 95.5,229.24 100.13,220.01 104.52,213.09 112.38,206.17 117.29,196.94 122.38,190.02 128.0,185.41 132.09,176.18 136.7,169.26 141.98,166.96 145.95,160.04 150.86,150.81 155.59,146.19 160.4,136.97 166.67,127.74 170.86,120.82 176.51,115.59" fill="none" stroke="#5ee7ba" stroke-width="2.4" stroke-opacity="0.8" stroke-linejoin="round"/>
+<circle cx="176.51" cy="115.59" r="6" fill="#5ee7ba"/>
+<text x="716" y="215" text-anchor="end" font-size="18" font-weight="550" fill="#5ee7ba">0:51.1</text>
+<text x="716" y="265" text-anchor="end" font-size="18" font-weight="650" fill="#5ee7ba">0:52.2</text>
+<polyline points="76.0,264.0 80.31,222.5 84.27,193.92 88.22,173.45 92.21,153.37 96.16,134.35 100.15,116.56 100.73,115.59" fill="none" stroke="#ffc268" stroke-width="2.4" stroke-opacity="0.8" stroke-linejoin="round"/>
+<rect x="95.23" y="110.09" width="11" height="11" rx="1" fill="#ffc268"/>
+<text x="836" y="135" text-anchor="end" font-size="18" font-weight="550" fill="#ffc268">0:12.6</text>
+<polyline points="76.0,264.0 80.32,228.36 84.26,195.1 88.25,175.41 92.27,167.4 96.25,146.67 100.22,128.6 103.84,115.59" fill="none" stroke="#ffc268" stroke-width="2.4" stroke-opacity="0.8" stroke-linejoin="round"/>
+<rect x="98.34" y="110.09" width="11" height="11" rx="1" fill="#ffc268"/>
+<text x="836" y="175" text-anchor="end" font-size="18" font-weight="550" fill="#ffc268">0:14.2</text>
+<polyline points="76.0,264.0 80.31,224.13 84.27,194.63 88.26,175.43 92.25,160.47 96.21,139.97 100.18,122.41 102.9,115.59" fill="none" stroke="#ffc268" stroke-width="2.4" stroke-opacity="0.8" stroke-linejoin="round"/>
+<rect x="97.4" y="110.09" width="11" height="11" rx="1" fill="#ffc268"/>
+<text x="836" y="215" text-anchor="end" font-size="18" font-weight="550" fill="#ffc268">0:13.7</text>
+<text x="836" y="265" text-anchor="end" font-size="18" font-weight="650" fill="#ffc268">0:13.7</text>
+<line x1="28" y1="308" x2="836" y2="308" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="337" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">Indexed entries over time  ·  Minutes and seconds</text>
+<text x="836" y="337" text-anchor="end" font-size="16" font-weight="450" fill="#aebcd0">Reindex uses the updated database</text>
+</g>
+</svg>

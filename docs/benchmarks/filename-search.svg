@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="428" viewBox="0 0 864 428" role="img" aria-labelledby="title description">
+<title id="title">Time to show eight matches</title>
+<desc id="description">Windows 11  ·  8,201 files  ·  24 searches per app. Time until a window capture shows all eight names. JFFI took 820 ms less than File Explorer. JFFI (indexed) median 31.8 ms, 95th percentile 39.0 ms. Files suggestions median 375.3 ms, 95th percentile 396.4 ms. File Explorer median 851.8 ms, 95th percentile 869.5 ms.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">Time to show eight matches</text>
+<text x="28" y="70" text-anchor="start" font-size="17" font-weight="450" fill="#aebcd0">Windows 11  ·  8,201 files  ·  24 searches per app</text>
+<line x1="28" y1="97" x2="836" y2="97" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="125" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">App</text>
+<text x="701" y="125" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">Median</text>
+<text x="836" y="125" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">95th percentile</text>
+<text x="636" y="61" text-anchor="end" font-size="36" font-weight="700" fill="#5ee7ba">820 ms</text>
+<text x="652" y="44" text-anchor="start" font-size="16" font-weight="550" fill="#f4f7fc">less per search in JFFI</text>
+<text x="652" y="68" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">vs. File Explorer</text>
+<text x="206" y="125" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">Time in ms  ·  Lower is faster</text>
+<text x="206.0" y="351" text-anchor="middle" font-size="15" font-weight="500" fill="#aebcd0">20</text>
+<line x1="206" y1="150" x2="206" y2="330" stroke="#2a384a" stroke-width="1"/>
+<text x="294.068" y="351" text-anchor="middle" font-size="15" font-weight="500" fill="#aebcd0">50</text>
+<line x1="294.068" y1="150" x2="294.068" y2="330" stroke="#2a384a" stroke-width="1"/>
+<text x="360.689" y="351" text-anchor="middle" font-size="15" font-weight="500" fill="#aebcd0">100</text>
+<line x1="360.689" y1="150" x2="360.689" y2="330" stroke="#2a384a" stroke-width="1"/>
+<text x="427.311" y="351" text-anchor="middle" font-size="15" font-weight="500" fill="#aebcd0">200</text>
+<line x1="427.311" y1="150" x2="427.311" y2="330" stroke="#2a384a" stroke-width="1"/>
+<text x="515.379" y="351" text-anchor="middle" font-size="15" font-weight="500" fill="#aebcd0">500</text>
+<line x1="515.379" y1="150" x2="515.379" y2="330" stroke="#2a384a" stroke-width="1"/>
+<text x="582.0" y="351" text-anchor="middle" font-size="15" font-weight="500" fill="#aebcd0">1,000</text>
+<line x1="582" y1="150" x2="582" y2="330" stroke="#2a384a" stroke-width="1"/>
+<g id="search-0">
+<text x="28" y="182" text-anchor="start" font-size="18" font-weight="600" fill="#5ee7ba">JFFI (indexed)</text>
+<text x="701" y="182" text-anchor="end" font-size="20" font-weight="650" fill="#f4f7fc">31.8 ms</text>
+<text x="836" y="182" text-anchor="end" font-size="17" font-weight="500" fill="#aebcd0">39.0 ms</text>
+<line x1="206" y1="176" x2="582" y2="176" stroke="#2a384a" stroke-width="2"/>
+<g stroke="#5ee7ba" stroke-width="1.5" stroke-linecap="round">
+<path d="M251.191 186v7" opacity=".6"/>
+<path d="M254.883 186v7" opacity=".6"/>
+<path d="M241.320 186v7" opacity=".6"/>
+<path d="M244.504 186v7" opacity=".6"/>
+<path d="M267.802 186v7" opacity=".6"/>
+<path d="M248.996 186v7" opacity=".6"/>
+<path d="M248.223 186v7" opacity=".6"/>
+<path d="M270.183 186v7" opacity=".6"/>
+<path d="M232.482 186v7" opacity=".6"/>
+<path d="M258.167 186v7" opacity=".6"/>
+<path d="M246.058 186v7" opacity=".6"/>
+<path d="M277.414 186v7" opacity=".6"/>
+<path d="M264.225 186v7" opacity=".6"/>
+<path d="M252.552 186v7" opacity=".6"/>
+<path d="M247.411 186v7" opacity=".6"/>
+<path d="M257.671 186v7" opacity=".6"/>
+<path d="M249.943 186v7" opacity=".6"/>
+<path d="M228.079 186v7" opacity=".6"/>
+<path d="M268.534 186v7" opacity=".6"/>
+<path d="M236.840 186v7" opacity=".6"/>
+<path d="M228.116 186v7" opacity=".6"/>
+<path d="M252.352 186v7" opacity=".6"/>
+<path d="M252.368 186v7" opacity=".6"/>
+<path d="M246.867 186v7" opacity=".6"/>
+</g>
+<circle cx="250.569" cy="176" r="11" fill="#5ee7ba" opacity=".18"/>
+<circle cx="250.569" cy="176" r="6.5" fill="#5ee7ba"/>
+</g>
+<g id="search-2">
+<text x="28" y="249" text-anchor="start" font-size="18" font-weight="600" fill="#ffc268">Files suggestions</text>
+<text x="701" y="249" text-anchor="end" font-size="20" font-weight="650" fill="#f4f7fc">375.3 ms</text>
+<text x="836" y="249" text-anchor="end" font-size="17" font-weight="500" fill="#aebcd0">396.4 ms</text>
+<line x1="206" y1="243" x2="582" y2="243" stroke="#2a384a" stroke-width="2"/>
+<g stroke="#ffc268" stroke-width="1.5" stroke-linecap="round">
+<path d="M490.547 253v7" opacity=".6"/>
+<path d="M486.582 253v7" opacity=".6"/>
+<path d="M487.724 253v7" opacity=".6"/>
+<path d="M490.692 253v7" opacity=".6"/>
+<path d="M487.322 253v7" opacity=".6"/>
+<path d="M489.098 253v7" opacity=".6"/>
+<path d="M496.784 253v7" opacity=".6"/>
+<path d="M489.704 253v7" opacity=".6"/>
+<path d="M486.622 253v7" opacity=".6"/>
+<path d="M486.044 253v7" opacity=".6"/>
+<path d="M487.876 253v7" opacity=".6"/>
+<path d="M487.557 253v7" opacity=".6"/>
+<path d="M486.025 253v7" opacity=".6"/>
+<path d="M486.111 253v7" opacity=".6"/>
+<path d="M488.399 253v7" opacity=".6"/>
+<path d="M488.012 253v7" opacity=".6"/>
+<path d="M486.506 253v7" opacity=".6"/>
+<path d="M489.596 253v7" opacity=".6"/>
+<path d="M486.471 253v7" opacity=".6"/>
+<path d="M486.264 253v7" opacity=".6"/>
+<path d="M492.127 253v7" opacity=".6"/>
+<path d="M493.065 253v7" opacity=".6"/>
+<path d="M487.454 253v7" opacity=".6"/>
+<path d="M491.053 253v7" opacity=".6"/>
+</g>
+<circle cx="487.800" cy="243" r="11" fill="#ffc268" opacity=".18"/>
+<circle cx="487.800" cy="243" r="6.5" fill="#ffc268"/>
+</g>
+<g id="search-1">
+<text x="28" y="316" text-anchor="start" font-size="18" font-weight="600" fill="#80baff">File Explorer</text>
+<text x="701" y="316" text-anchor="end" font-size="20" font-weight="650" fill="#f4f7fc">851.8 ms</text>
+<text x="836" y="316" text-anchor="end" font-size="17" font-weight="500" fill="#aebcd0">869.5 ms</text>
+<line x1="206" y1="310" x2="582" y2="310" stroke="#2a384a" stroke-width="2"/>
+<g stroke="#80baff" stroke-width="1.5" stroke-linecap="round">
+<path d="M565.437 320v7" opacity=".6"/>
+<path d="M565.494 320v7" opacity=".6"/>
+<path d="M567.332 320v7" opacity=".6"/>
+<path d="M570.650 320v7" opacity=".6"/>
+<path d="M564.751 320v7" opacity=".6"/>
+<path d="M566.300 320v7" opacity=".6"/>
+<path d="M566.765 320v7" opacity=".6"/>
+<path d="M567.377 320v7" opacity=".6"/>
+<path d="M566.492 320v7" opacity=".6"/>
+<path d="M567.033 320v7" opacity=".6"/>
+<path d="M567.420 320v7" opacity=".6"/>
+<path d="M567.557 320v7" opacity=".6"/>
+<path d="M566.003 320v7" opacity=".6"/>
+<path d="M564.561 320v7" opacity=".6"/>
+<path d="M567.151 320v7" opacity=".6"/>
+<path d="M566.831 320v7" opacity=".6"/>
+<path d="M566.351 320v7" opacity=".6"/>
+<path d="M565.221 320v7" opacity=".6"/>
+<path d="M563.695 320v7" opacity=".6"/>
+<path d="M565.509 320v7" opacity=".6"/>
+<path d="M566.677 320v7" opacity=".6"/>
+<path d="M568.561 320v7" opacity=".6"/>
+<path d="M566.488 320v7" opacity=".6"/>
+<path d="M566.779 320v7" opacity=".6"/>
+</g>
+<circle cx="566.585" cy="310" r="11" fill="#80baff" opacity=".18"/>
+<circle cx="566.585" cy="310" r="6.5" fill="#80baff"/>
+</g>
+<line x1="28" y1="372" x2="836" y2="372" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="403" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">Dots show medians. Ticks show individual searches.</text>
+<text x="836" y="403" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">Logarithmic scale</text>
+</g>
+</svg>

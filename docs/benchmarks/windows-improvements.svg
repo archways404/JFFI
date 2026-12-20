@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="332" viewBox="0 0 864 332" role="img" aria-labelledby="title description">
+<title id="title">JFFI on Windows · Before and after</title>
+<desc id="description">Index the drive went from 127.92 s to 52.24 s. The updated build took 59% less time. Reindex the drive went from 50.15 s to 13.68 s. The updated build took 73% less time. Refresh after 8 new files went from 241.7 ms to 31.7 ms. The updated build took 87% less time. Read 8,192 filenames went from 263.51 ms to 31.75 ms. The updated build took 88% less time.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">JFFI on Windows · Before and after</text>
+<text x="836" y="39" text-anchor="end" font-size="17" font-weight="500" fill="#aebcd0">Median times</text>
+<line x1="28" y1="62" x2="836" y2="62" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="96" text-anchor="start" font-size="17" font-weight="450" fill="#aebcd0">Task</text>
+<text x="408" y="96" text-anchor="end" font-size="17" font-weight="600" fill="#80baff">Earlier</text>
+<text x="548" y="96" text-anchor="end" font-size="17" font-weight="600" fill="#5ee7ba">Updated</text>
+<text x="590" y="96" text-anchor="start" font-size="17" font-weight="450" fill="#aebcd0">Time saved</text>
+<text x="28" y="144" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">Index the drive</text>
+<text x="408" y="144" text-anchor="end" font-size="19" font-weight="550" fill="#80baff">127.92 s</text>
+<text x="548" y="144" text-anchor="end" font-size="19" font-weight="650" fill="#5ee7ba">52.24 s</text>
+<rect x="590" y="131" width="167" height="14" rx="4" fill="#233042"/><rect x="590" y="131" width="98.805" height="14" rx="4" fill="#5ee7ba"/>
+<text x="836" y="145" text-anchor="end" font-size="21" font-weight="650" fill="#f4f7fc">59%</text>
+<text x="28" y="195" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">Reindex the drive</text>
+<text x="408" y="195" text-anchor="end" font-size="19" font-weight="550" fill="#80baff">50.15 s</text>
+<text x="548" y="195" text-anchor="end" font-size="19" font-weight="650" fill="#5ee7ba">13.68 s</text>
+<rect x="590" y="182" width="167" height="14" rx="4" fill="#233042"/><rect x="590" y="182" width="121.454" height="14" rx="4" fill="#5ee7ba"/>
+<text x="836" y="196" text-anchor="end" font-size="21" font-weight="650" fill="#f4f7fc">73%</text>
+<text x="28" y="246" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">Refresh after 8 new files</text>
+<text x="408" y="246" text-anchor="end" font-size="19" font-weight="550" fill="#80baff">241.7 ms</text>
+<text x="548" y="246" text-anchor="end" font-size="19" font-weight="650" fill="#5ee7ba">31.7 ms</text>
+<rect x="590" y="233" width="167" height="14" rx="4" fill="#233042"/><rect x="590" y="233" width="145.130" height="14" rx="4" fill="#5ee7ba"/>
+<text x="836" y="247" text-anchor="end" font-size="21" font-weight="650" fill="#f4f7fc">87%</text>
+<text x="28" y="297" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">Read 8,192 filenames</text>
+<text x="408" y="297" text-anchor="end" font-size="19" font-weight="550" fill="#80baff">263.51 ms</text>
+<text x="548" y="297" text-anchor="end" font-size="19" font-weight="650" fill="#5ee7ba">31.75 ms</text>
+<rect x="590" y="284" width="167" height="14" rx="4" fill="#233042"/><rect x="590" y="284" width="146.881" height="14" rx="4" fill="#5ee7ba"/>
+<text x="836" y="298" text-anchor="end" font-size="21" font-weight="650" fill="#f4f7fc">88%</text>
+</g>
+</svg>

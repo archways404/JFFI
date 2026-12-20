@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="300" viewBox="0 0 864 300" role="img" aria-labelledby="title description">
+<title id="title">Indexing progress</title>
+<desc id="description">2,984,175 entries in 223.683 seconds. The scanner skipped 840 items.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">Indexing progress</text>
+<text x="836" y="39" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">Macintosh HD  ·  First scan</text>
+<defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#5ee7ba" stop-opacity=".26"/><stop offset="1" stop-color="#5ee7ba" stop-opacity=".02"/></linearGradient></defs>
+<line x1="80" y1="245" x2="578" y2="245" stroke="#2a384a" stroke-width="1"/>
+<text x="64" y="250.0" text-anchor="end" font-size="15" font-weight="450" fill="#aebcd0">0</text>
+<line x1="80" y1="191.33" x2="578" y2="191.33" stroke="#2a384a" stroke-width="1"/>
+<text x="64" y="196.33" text-anchor="end" font-size="15" font-weight="450" fill="#aebcd0">1M</text>
+<line x1="80" y1="137.67" x2="578" y2="137.67" stroke="#2a384a" stroke-width="1"/>
+<text x="64" y="142.67" text-anchor="end" font-size="15" font-weight="450" fill="#aebcd0">2M</text>
+<line x1="80" y1="84" x2="578" y2="84" stroke="#2a384a" stroke-width="1"/>
+<text x="64" y="89.0" text-anchor="end" font-size="15" font-weight="450" fill="#aebcd0">3M</text>
+<text x="80.0" y="271" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">0:00</text>
+<text x="213.58" y="271" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">1:00</text>
+<text x="347.16" y="271" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">2:00</text>
+<text x="480.75" y="271" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">3:00</text>
+<text x="578" y="271" text-anchor="middle" font-size="15" font-weight="600" fill="#5ee7ba">3:44</text>
+<polygon points="80.00,245.00 89.26,239.00 99.06,232.96 108.76,227.46 118.56,222.08 128.18,216.58 137.77,211.75 147.35,207.79 157.19,205.44 167.12,201.37 176.80,197.75 187.20,196.37 197.02,193.51 206.55,189.89 216.23,187.37 225.78,184.95 235.36,182.53 244.97,180.13 254.52,178.92 264.05,177.10 273.56,174.69 283.11,172.51 292.68,170.65 302.61,168.37 312.32,165.07 322.05,160.34 331.60,157.92 341.33,155.79 350.93,153.60 360.66,152.06 370.23,148.44 379.80,144.59 389.80,142.45 399.62,138.38 409.15,135.08 419.32,133.00 428.98,130.14 438.56,127.06 448.11,123.87 457.70,121.67 467.65,119.37 477.25,116.96 486.89,114.11 496.55,111.36 506.06,108.40 515.92,105.54 525.50,103.12 535.09,100.48 544.91,96.65 554.91,93.49 564.43,90.19 573.96,86.57 577.99,84.85 578,245" fill="url(#area)"/>
+<polyline points="80.00,245.00 89.26,239.00 99.06,232.96 108.76,227.46 118.56,222.08 128.18,216.58 137.77,211.75 147.35,207.79 157.19,205.44 167.12,201.37 176.80,197.75 187.20,196.37 197.02,193.51 206.55,189.89 216.23,187.37 225.78,184.95 235.36,182.53 244.97,180.13 254.52,178.92 264.05,177.10 273.56,174.69 283.11,172.51 292.68,170.65 302.61,168.37 312.32,165.07 322.05,160.34 331.60,157.92 341.33,155.79 350.93,153.60 360.66,152.06 370.23,148.44 379.80,144.59 389.80,142.45 399.62,138.38 409.15,135.08 419.32,133.00 428.98,130.14 438.56,127.06 448.11,123.87 457.70,121.67 467.65,119.37 477.25,116.96 486.89,114.11 496.55,111.36 506.06,108.40 515.92,105.54 525.50,103.12 535.09,100.48 544.91,96.65 554.91,93.49 564.43,90.19 573.96,86.57 577.99,84.85" fill="none" stroke="#5ee7ba" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="577.993" cy="84.849275" r="6" fill="#5ee7ba"/>
+<line x1="622" y1="76" x2="622" y2="267" stroke="#2a384a" stroke-width="1"/>
+<text x="653" y="100" text-anchor="start" font-size="24" font-weight="650" fill="#5ee7ba">2,984,175</text>
+<text x="653" y="123" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">entries indexed</text>
+<text x="653" y="167" text-anchor="start" font-size="24" font-weight="650" fill="#f4f7fc">13,341</text>
+<text x="653" y="190" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">entries per second</text>
+<text x="653" y="234" text-anchor="start" font-size="24" font-weight="650" fill="#f4f7fc">821 MiB</text>
+<text x="653" y="257" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">index database</text>
+</g>
+</svg>

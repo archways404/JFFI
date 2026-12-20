@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="317" viewBox="0 0 864 317" role="img" aria-labelledby="title description">
+<title id="title">Search as you type</title>
+<desc id="description">JFFI at the 300 ms checkpoint had 4 complete, 0 changing and 0 still showing the previous query. JFFI at the 900 ms checkpoint had 4 complete, 0 changing and 0 still showing the previous query. Files 4.4 at the 300 ms checkpoint had 1 complete, 2 changing and 1 still showing the previous query. Files 4.4 at the 900 ms checkpoint had 4 complete, 0 changing and 0 still showing the previous query. File Explorer at the 300 ms checkpoint had 0 complete, 0 changing and 4 still showing the previous query. File Explorer at the 900 ms checkpoint had 4 complete, 0 changing and 0 still showing the previous query.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">Search as you type</text>
+<text x="836" y="39" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">8,201 files  ·  8 matches per query</text>
+<text x="28" y="83" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">Windows app</text>
+<text x="296" y="83" text-anchor="middle" font-size="16" font-weight="500" fill="#aebcd0">Requested at 300 ms</text>
+<text x="544" y="83" text-anchor="middle" font-size="16" font-weight="500" fill="#aebcd0">Requested at 900 ms</text>
+<text x="836" y="83" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">Settled queries</text>
+<line x1="28" y1="97" x2="836" y2="97" stroke="#2a384a" stroke-width="1"/>
+<line x1="420" y1="108" x2="420" y2="243" stroke="#2a384a" stroke-width="1"/>
+<line x1="681" y1="108" x2="681" y2="243" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="130" text-anchor="start" font-size="18" font-weight="600" fill="#f4f7fc">JFFI</text>
+<rect x="217" y="111" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M224 124l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="261" y="111" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M268 124l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="305" y="111" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M312 124l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="349" y="111" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M356 124l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="465" y="111" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M472 124l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="509" y="111" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M516 124l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="553" y="111" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M560 124l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="597" y="111" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M604 124l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="836" y="130" text-anchor="end" font-size="18" font-weight="600" fill="#f4f7fc">8 of 8</text>
+<text x="28" y="180" text-anchor="start" font-size="18" font-weight="600" fill="#f4f7fc">Files 4.4</text>
+<rect x="218" y="162" width="24" height="24" rx="6" fill="none" stroke="#ffc268" stroke-width="2"/><path d="M230 162h6q6 0 6 6v12q0 6-6 6h-6Z" fill="#ffc268"/>
+<rect x="261" y="161" width="26" height="26" rx="7" fill="#303f53"/><line x1="268" y1="174" x2="280" y2="174" stroke="#aebcd0" stroke-width="2.5"/>
+<rect x="305" y="161" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M312 174l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="350" y="162" width="24" height="24" rx="6" fill="none" stroke="#ffc268" stroke-width="2"/><path d="M362 162h6q6 0 6 6v12q0 6-6 6h-6Z" fill="#ffc268"/>
+<rect x="465" y="161" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M472 174l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="509" y="161" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M516 174l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="553" y="161" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M560 174l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="597" y="161" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M604 174l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="836" y="180" text-anchor="end" font-size="18" font-weight="600" fill="#f4f7fc">8 of 8</text>
+<text x="28" y="230" text-anchor="start" font-size="18" font-weight="600" fill="#f4f7fc">File Explorer</text>
+<rect x="217" y="211" width="26" height="26" rx="7" fill="#303f53"/><line x1="224" y1="224" x2="236" y2="224" stroke="#aebcd0" stroke-width="2.5"/>
+<rect x="261" y="211" width="26" height="26" rx="7" fill="#303f53"/><line x1="268" y1="224" x2="280" y2="224" stroke="#aebcd0" stroke-width="2.5"/>
+<rect x="305" y="211" width="26" height="26" rx="7" fill="#303f53"/><line x1="312" y1="224" x2="324" y2="224" stroke="#aebcd0" stroke-width="2.5"/>
+<rect x="349" y="211" width="26" height="26" rx="7" fill="#303f53"/><line x1="356" y1="224" x2="368" y2="224" stroke="#aebcd0" stroke-width="2.5"/>
+<rect x="465" y="211" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M472 224l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="509" y="211" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M516 224l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="553" y="211" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M560 224l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="597" y="211" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M604 224l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="836" y="230" text-anchor="end" font-size="18" font-weight="600" fill="#f4f7fc">8 of 8</text>
+<line x1="28" y1="254" x2="836" y2="254" stroke="#2a384a" stroke-width="1"/>
+<rect x="29" y="272" width="26" height="26" rx="7" fill="#5ee7ba"/><path d="M36 285l4 4 8-9" fill="none" stroke="#101722" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="65" y="291" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">All 8 names</text>
+<rect x="224" y="273" width="24" height="24" rx="6" fill="none" stroke="#ffc268" stroke-width="2"/><path d="M236 273h6q6 0 6 6v12q0 6-6 6h-6Z" fill="#ffc268"/>
+<text x="260" y="291" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">Changed during capture</text>
+<rect x="495" y="272" width="26" height="26" rx="7" fill="#303f53"/><line x1="502" y1="285" x2="514" y2="285" stroke="#aebcd0" stroke-width="2.5"/>
+<text x="532" y="291" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">Previous results</text>
+</g>
+</svg>

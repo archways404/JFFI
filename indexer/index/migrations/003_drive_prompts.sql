@@ -1,0 +1,3 @@
+CREATE TABLE drive_prompts (
+    path BLOB NOT NULL PRIMARY KEY
+) WITHOUT ROWID;

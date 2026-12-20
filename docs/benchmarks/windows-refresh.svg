@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="457" viewBox="0 0 864 457" role="img" aria-labelledby="title description">
+<title id="title">Live folder refresh</title>
+<desc id="description">Files added, 400 ms polling. Median 241.7 ms, 95th percentile 424.1 ms. Files added, Windows notifications. Median 65.2 ms, 95th percentile 68.4 ms. Files added, Notifications + reuse. Median 31.7 ms, 95th percentile 34.1 ms. Files removed, 400 ms polling. Median 238.5 ms, 95th percentile 408.7 ms. Files removed, Windows notifications. Median 66.6 ms, 95th percentile 69.0 ms. Files removed, Notifications + reuse. Median 32.1 ms, 95th percentile 34.9 ms.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">Live folder refresh</text>
+<text x="836" y="39" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">JFFI on Windows  ·  36 batches per build</text>
+<text x="28" y="83" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">Change in open folder</text>
+<text x="428" y="83" text-anchor="middle" font-size="15" font-weight="500" fill="#aebcd0">Time to GPUI paint  ·  Milliseconds</text>
+<circle cx="644" cy="77" r="6" fill="#5ee7ba"/>
+<text x="714" y="83" text-anchor="end" font-size="16" font-weight="550" fill="#5ee7ba">Median</text>
+<path d="M749 70l7 7-7 7-7-7Z" fill="#80baff"/>
+<text x="836" y="83" text-anchor="end" font-size="16" font-weight="550" fill="#80baff">95th pct.</text>
+<line x1="28" y1="97" x2="836" y2="97" stroke="#2a384a" stroke-width="1"/>
+<line x1="252" y1="108" x2="252" y2="415" stroke="#2a384a" stroke-width="1"/>
+<text x="252.0" y="438" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">0</text>
+<line x1="322.4" y1="108" x2="322.4" y2="415" stroke="#2a384a" stroke-width="1"/>
+<text x="322.4" y="438" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">100</text>
+<line x1="392.8" y1="108" x2="392.8" y2="415" stroke="#2a384a" stroke-width="1"/>
+<text x="392.8" y="438" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">200</text>
+<line x1="463.2" y1="108" x2="463.2" y2="415" stroke="#2a384a" stroke-width="1"/>
+<text x="463.2" y="438" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">300</text>
+<line x1="533.6" y1="108" x2="533.6" y2="415" stroke="#2a384a" stroke-width="1"/>
+<text x="533.6" y="438" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">400</text>
+<line x1="604" y1="108" x2="604" y2="415" stroke="#2a384a" stroke-width="1"/>
+<text x="604.0" y="438" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">500</text>
+<text x="28" y="125" text-anchor="start" font-size="16" font-weight="550" fill="#aebcd0">8 files added</text>
+<circle cx="286.06" cy="148" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.69" cy="151" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.83" cy="154" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="307.9" cy="157" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="311.17" cy="160" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="311.53" cy="148" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="340.11" cy="151" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="341.91" cy="154" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="342.67" cy="157" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="350.6" cy="160" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="351.58" cy="148" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="362.74" cy="151" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="374.65" cy="154" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="385.31" cy="157" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="387.56" cy="160" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="396.14" cy="148" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="403.56" cy="151" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="416.86" cy="154" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="427.52" cy="157" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="431.43" cy="160" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="432.54" cy="148" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="449.71" cy="151" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="449.89" cy="154" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="454.38" cy="157" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="472.98" cy="160" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="482.96" cy="148" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="485.15" cy="151" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="495.58" cy="154" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="502.37" cy="157" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="524.73" cy="160" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="527.15" cy="148" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="527.3" cy="151" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="527.8" cy="154" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="541.68" cy="157" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="550.57" cy="160" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="557.82" cy="148" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<text x="28" y="160" text-anchor="start" font-size="17" font-weight="500" fill="#f4f7fc">400 ms polling</text>
+<circle cx="422.19" cy="154" r="6" fill="#5ee7ba"/>
+<path d="M550.57 147l7 7-7 7-7-7Z" fill="#80baff"/>
+<text x="714" y="160" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">241.7</text>
+<text x="836" y="160" text-anchor="end" font-size="18" font-weight="550" fill="#80baff">424.1</text>
+<circle cx="287.3" cy="188" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="287.32" cy="191" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="289.05" cy="194" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="290.29" cy="197" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="296.22" cy="200" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="296.49" cy="188" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="296.57" cy="191" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="296.72" cy="194" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="296.75" cy="197" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="297.13" cy="200" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="297.17" cy="188" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="297.31" cy="191" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="297.35" cy="194" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="297.5" cy="197" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="297.62" cy="200" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="297.72" cy="188" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="297.75" cy="191" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="297.84" cy="194" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="297.95" cy="197" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.26" cy="200" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.32" cy="188" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.38" cy="191" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.64" cy="194" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.67" cy="197" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.98" cy="200" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.02" cy="188" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.03" cy="191" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.27" cy="194" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.32" cy="197" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.35" cy="200" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.43" cy="188" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.72" cy="191" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="300.04" cy="194" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="300.05" cy="197" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="300.15" cy="200" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="301.24" cy="188" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<text x="28" y="200" text-anchor="start" font-size="17" font-weight="500" fill="#f4f7fc">Windows notifications</text>
+<circle cx="297.89" cy="187" r="6" fill="#5ee7ba"/>
+<path d="M300.15 194l7 7-7 7-7-7Z" fill="#80baff"/>
+<text x="714" y="200" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">65.2</text>
+<text x="836" y="200" text-anchor="end" font-size="18" font-weight="550" fill="#80baff">68.4</text>
+<circle cx="263.85" cy="228" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="264.35" cy="231" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="265.48" cy="234" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="273.41" cy="237" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="273.5" cy="240" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="273.54" cy="228" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="273.69" cy="231" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="273.72" cy="234" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="273.74" cy="237" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="273.74" cy="240" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="273.98" cy="228" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.09" cy="231" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.09" cy="234" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.16" cy="237" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.17" cy="240" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.24" cy="228" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.27" cy="231" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.27" cy="234" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.3" cy="237" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.36" cy="240" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.51" cy="228" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.53" cy="231" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.62" cy="234" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.69" cy="237" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.74" cy="240" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.77" cy="228" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.81" cy="231" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.99" cy="234" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="275.01" cy="237" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="275.14" cy="240" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="275.19" cy="228" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="275.32" cy="231" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="275.41" cy="234" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="275.76" cy="237" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="275.99" cy="240" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="276.71" cy="228" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<text x="28" y="240" text-anchor="start" font-size="17" font-weight="500" fill="#f4f7fc">Notifications + reuse</text>
+<circle cx="274.29" cy="227" r="6" fill="#5ee7ba"/>
+<path d="M275.99 234l7 7-7 7-7-7Z" fill="#80baff"/>
+<text x="714" y="240" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">31.7</text>
+<text x="836" y="240" text-anchor="end" font-size="18" font-weight="550" fill="#80baff">34.1</text>
+<text x="28" y="286" text-anchor="start" font-size="16" font-weight="550" fill="#aebcd0">8 files removed</text>
+<circle cx="287.32" cy="309" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="289.03" cy="312" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="291.83" cy="315" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="310.53" cy="318" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="321.54" cy="321" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="322.61" cy="309" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="332.38" cy="312" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="332.84" cy="315" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="343.17" cy="318" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="352.81" cy="321" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="364.97" cy="309" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="367.98" cy="312" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="377.53" cy="315" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="378.67" cy="318" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="386.74" cy="321" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="400.01" cy="309" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="408.22" cy="312" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="409.54" cy="315" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="430.32" cy="318" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="441.55" cy="321" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="442.9" cy="309" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="446.27" cy="312" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="451.77" cy="315" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="453.25" cy="318" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="465.75" cy="321" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="471.44" cy="309" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="476.44" cy="312" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="496.12" cy="315" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="501.23" cy="318" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="507.51" cy="321" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="516.89" cy="309" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="527.27" cy="312" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="537.5" cy="315" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="538.07" cy="318" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="539.73" cy="321" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="550.53" cy="309" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<text x="28" y="321" text-anchor="start" font-size="17" font-weight="500" fill="#f4f7fc">400 ms polling</text>
+<circle cx="419.93" cy="315" r="6" fill="#5ee7ba"/>
+<path d="M539.73 308l7 7-7 7-7-7Z" fill="#80baff"/>
+<text x="714" y="321" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">238.5</text>
+<text x="836" y="321" text-anchor="end" font-size="18" font-weight="550" fill="#80baff">408.7</text>
+<circle cx="287.97" cy="349" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="288.48" cy="352" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="290.62" cy="355" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="297.05" cy="358" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="297.11" cy="361" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="297.47" cy="349" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="297.66" cy="352" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="297.96" cy="355" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.04" cy="358" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.05" cy="361" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.09" cy="349" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.2" cy="352" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.28" cy="355" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.49" cy="358" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.7" cy="361" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.84" cy="349" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.84" cy="352" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.9" cy="355" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.93" cy="358" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="298.98" cy="361" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.01" cy="349" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.21" cy="352" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.24" cy="355" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.28" cy="358" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.29" cy="361" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.29" cy="349" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.3" cy="352" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="299.4" cy="355" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="300.18" cy="358" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="300.19" cy="361" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="300.24" cy="349" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="300.26" cy="352" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="300.47" cy="355" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="300.56" cy="358" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="300.57" cy="361" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="301.28" cy="349" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<text x="28" y="361" text-anchor="start" font-size="17" font-weight="500" fill="#f4f7fc">Windows notifications</text>
+<circle cx="298.92" cy="348" r="6" fill="#5ee7ba"/>
+<path d="M300.57 355l7 7-7 7-7-7Z" fill="#80baff"/>
+<text x="714" y="361" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">66.6</text>
+<text x="836" y="361" text-anchor="end" font-size="18" font-weight="550" fill="#80baff">69.0</text>
+<circle cx="264.52" cy="389" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="265.0" cy="392" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="265.37" cy="395" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="266.93" cy="398" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="273.61" cy="401" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="273.68" cy="389" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="273.84" cy="392" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="273.86" cy="395" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.04" cy="398" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.15" cy="401" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.18" cy="389" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.31" cy="392" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.35" cy="395" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.38" cy="398" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.39" cy="401" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.45" cy="389" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.52" cy="392" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.59" cy="395" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.64" cy="398" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.69" cy="401" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.81" cy="389" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.91" cy="392" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.93" cy="395" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.96" cy="398" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="274.97" cy="401" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="275.05" cy="389" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="275.23" cy="392" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="275.33" cy="395" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="275.34" cy="398" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="275.39" cy="401" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="275.57" cy="389" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="276.21" cy="392" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="276.23" cy="395" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="276.24" cy="398" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="276.56" cy="401" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<circle cx="276.64" cy="389" r="2.8" fill="#aebcd0" opacity="0.5"/>
+<text x="28" y="401" text-anchor="start" font-size="17" font-weight="500" fill="#f4f7fc">Notifications + reuse</text>
+<circle cx="274.62" cy="388" r="6" fill="#5ee7ba"/>
+<path d="M276.56 395l7 7-7 7-7-7Z" fill="#80baff"/>
+<text x="714" y="401" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">32.1</text>
+<text x="836" y="401" text-anchor="end" font-size="18" font-weight="550" fill="#80baff">34.9</text>
+<line x1="28" y1="258" x2="836" y2="258" stroke="#2a384a" stroke-width="1"/>
+</g>
+</svg>

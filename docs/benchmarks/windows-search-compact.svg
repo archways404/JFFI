@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="347" viewBox="0 0 432 347" role="img" aria-labelledby="title description">
+<title id="title">Filename search on Windows</title>
+<desc id="description">160 searches per running reader. Both comparisons use the same time scale. Median for JFFI · drive index was 3.23 ms against 5.03 ms for Windows Search · prefix. JFFI took 36% less time. 95th percentile for JFFI · drive index was 6.63 ms against 5.66 ms for Windows Search · prefix. JFFI took 17% more time.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="18" y="33" text-anchor="start" font-size="20" font-weight="650" fill="#f4f7fc">Filename search on Windows</text>
+<text x="18" y="61" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">160 searches per running reader</text>
+<line x1="18" y1="78" x2="414" y2="78" stroke="#2a384a" stroke-width="1"/>
+<text x="18" y="108" text-anchor="start" font-size="17" font-weight="600" fill="#f4f7fc">Median</text>
+<text x="414" y="108" text-anchor="end" font-size="16" font-weight="600" fill="#5ee7ba">JFFI took 36% less time</text>
+<text x="18" y="150" text-anchor="start" font-size="16" font-weight="600" fill="#5ee7ba">JFFI · drive index</text>
+<rect x="212" y="137" width="114" height="14" rx="4" fill="#233042"/><rect x="212" y="137" width="55.524" height="14" rx="4" fill="#5ee7ba"/>
+<text x="414" y="150" text-anchor="end" font-size="17" font-weight="600" fill="#f4f7fc">3.23 ms</text>
+<text x="18" y="187" text-anchor="start" font-size="16" font-weight="600" fill="#80baff">Windows Search · prefix</text>
+<rect x="212" y="174" width="114" height="14" rx="4" fill="#233042"/><rect x="212" y="174" width="86.498" height="14" rx="4" fill="#80baff"/>
+<text x="414" y="187" text-anchor="end" font-size="17" font-weight="600" fill="#f4f7fc">5.03 ms</text>
+<line x1="18" y1="212" x2="414" y2="212" stroke="#2a384a" stroke-width="1"/>
+<text x="18" y="242" text-anchor="start" font-size="17" font-weight="600" fill="#f4f7fc">95th percentile</text>
+<text x="414" y="242" text-anchor="end" font-size="16" font-weight="600" fill="#ffc268">JFFI took 17% more time</text>
+<text x="18" y="284" text-anchor="start" font-size="16" font-weight="600" fill="#5ee7ba">JFFI · drive index</text>
+<rect x="212" y="271" width="114" height="14" rx="4" fill="#233042"/><rect x="212" y="271" width="114.000" height="14" rx="4" fill="#5ee7ba"/>
+<text x="414" y="284" text-anchor="end" font-size="17" font-weight="600" fill="#f4f7fc">6.63 ms</text>
+<text x="18" y="321" text-anchor="start" font-size="16" font-weight="600" fill="#80baff">Windows Search · prefix</text>
+<rect x="212" y="308" width="114" height="14" rx="4" fill="#233042"/><rect x="212" y="308" width="97.302" height="14" rx="4" fill="#80baff"/>
+<text x="414" y="321" text-anchor="end" font-size="17" font-weight="600" fill="#f4f7fc">5.66 ms</text>
+</g>
+</svg>

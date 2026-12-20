@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="320" viewBox="0 0 864 320" role="img" aria-labelledby="title description">
+<title id="title">Folder updates on Windows 11</title>
+<desc id="description">Indexed folder. 36 batches · file change to first paint. 8 added, Median 47.2 ms, 8 added, 95th percentile 51.8 ms, 8 removed, Median 34.2 ms, 8 removed, 95th percentile 67.3 ms. Unindexed folder. 36 batches · file change to first paint. 8 added, Median 32.3 ms, 8 added, 95th percentile 35.0 ms, 8 removed, Median 32.3 ms, 8 removed, 95th percentile 36.0 ms.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">Folder updates on Windows 11</text>
+<rect x="519" y="26" width="12" height="12" rx="3" fill="#5ee7ba"/>
+<text x="539" y="38" text-anchor="start" font-size="16" font-weight="500" fill="#f4f7fc">Median</text>
+<rect x="691" y="26" width="12" height="12" rx="3" fill="#80baff"/>
+<text x="711" y="38" text-anchor="start" font-size="16" font-weight="500" fill="#f4f7fc">95th percentile</text>
+<line x1="28" y1="62" x2="836" y2="62" stroke="#2a384a" stroke-width="1"/>
+<line x1="432" y1="84" x2="432" y2="298" stroke="#2a384a" stroke-width="1"/>
+<g id="indexed">
+<text x="28" y="98" text-anchor="start" font-size="19" font-weight="650" fill="#f4f7fc">Indexed folder</text>
+<text x="28" y="122" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">36 batches · file change to first paint</text>
+<line x1="28" y1="204" x2="404" y2="204" stroke="#2a384a" stroke-width="1"/>
+<line x1="28" y1="239" x2="404" y2="239" stroke="#2a384a" stroke-width="1"/>
+<line x1="28" y1="274" x2="404" y2="274" stroke="#2a384a" stroke-width="1"/>
+<rect x="56" y="200.345866" width="50" height="73.654134" rx="3" fill="#5ee7ba"/>
+<text x="81" y="190" text-anchor="middle" font-size="16" font-weight="650" fill="#5ee7ba">47.2 ms</text>
+<text x="122" y="300" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">8 added</text>
+<rect x="138" y="193.140973" width="50" height="80.859027" rx="3" fill="#80baff"/>
+<text x="163" y="183" text-anchor="middle" font-size="16" font-weight="650" fill="#f4f7fc">51.8 ms</text>
+<rect x="244" y="220.647375" width="50" height="53.352625" rx="3" fill="#5ee7ba"/>
+<text x="269" y="211" text-anchor="middle" font-size="16" font-weight="650" fill="#5ee7ba">34.2 ms</text>
+<text x="310" y="300" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">8 removed</text>
+<rect x="326" y="169.000000" width="50" height="105.000000" rx="3" fill="#80baff"/>
+<text x="351" y="159" text-anchor="middle" font-size="16" font-weight="650" fill="#f4f7fc">67.3 ms</text>
+</g>
+<g id="unindexed">
+<text x="460" y="98" text-anchor="start" font-size="19" font-weight="650" fill="#f4f7fc">Unindexed folder</text>
+<text x="460" y="122" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">36 batches · file change to first paint</text>
+<line x1="460" y1="204" x2="836" y2="204" stroke="#2a384a" stroke-width="1"/>
+<line x1="460" y1="239" x2="836" y2="239" stroke="#2a384a" stroke-width="1"/>
+<line x1="460" y1="274" x2="836" y2="274" stroke="#2a384a" stroke-width="1"/>
+<rect x="488" y="223.632031" width="50" height="50.367969" rx="3" fill="#5ee7ba"/>
+<text x="513" y="214" text-anchor="middle" font-size="16" font-weight="650" fill="#5ee7ba">32.3 ms</text>
+<text x="554" y="300" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">8 added</text>
+<rect x="570" y="219.428715" width="50" height="54.571285" rx="3" fill="#80baff"/>
+<text x="595" y="209" text-anchor="middle" font-size="16" font-weight="650" fill="#f4f7fc">35.0 ms</text>
+<rect x="676" y="223.604582" width="50" height="50.395418" rx="3" fill="#5ee7ba"/>
+<text x="701" y="214" text-anchor="middle" font-size="16" font-weight="650" fill="#5ee7ba">32.3 ms</text>
+<text x="742" y="300" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">8 removed</text>
+<rect x="758" y="217.856030" width="50" height="56.143970" rx="3" fill="#80baff"/>
+<text x="783" y="208" text-anchor="middle" font-size="16" font-weight="650" fill="#f4f7fc">36.0 ms</text>
+</g>
+</g>
+</svg>

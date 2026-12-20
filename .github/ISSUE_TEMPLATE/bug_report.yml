@@ -1,0 +1,49 @@
+name: Bug report
+description: Report incorrect behavior, a crash or a missing file.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For security issues, use the private reporting instructions in SECURITY.md.
+        Use sample filenames and remove personal details from screenshots and logs.
+        If files may be at risk, reproduce with disposable copies only.
+  - type: input
+    id: version
+    attributes:
+      label: JFFI version or commit
+      description: Include the build label next to the sync indicator if available.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system and CPU architecture
+      placeholder: Windows 11 26H2 x64 or macOS 26 on Apple Silicon
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce this?
+      description: List the steps from a clean start. Mention whether the folder was indexed and whether sync was running.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include any error message and how often the issue occurs.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Additional details
+      description: A sanitized screenshot or a small example directory tree can help. Never upload an index database.

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="312" viewBox="0 0 864 312" role="img" aria-labelledby="title description">
+<title id="title">Paging through 8,192 files</title>
+<desc id="description">Page 1 took 1.82 ms before and 1.74 ms after. Page 2 took 1.84 ms before and 1.96 ms after. Page 3 took 1.85 ms before and 0.21 ms after. Page 82 took 3.78 ms before and 0.19 ms after. All 82 pages took 263.51 ms before and 31.75 ms after.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">Paging through 8,192 files</text>
+<text x="836" y="39" text-anchor="end" font-size="16" font-weight="500" fill="#aebcd0">100 rows per page  ·  48 passes per build</text>
+<text x="28" y="79" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">Median time per page in milliseconds</text>
+<line x1="494" y1="65" x2="494" y2="286" stroke="#2a384a" stroke-width="1"/>
+<text x="516" y="79" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">Median (ms)</text>
+<path d="M665 66l7 7-7 7-7-7Z" fill="#80baff"/>
+<text x="734" y="79" text-anchor="end" font-size="16" font-weight="600" fill="#80baff">Before</text>
+<circle cx="773" cy="73" r="6" fill="#5ee7ba"/>
+<text x="836" y="79" text-anchor="end" font-size="16" font-weight="600" fill="#5ee7ba">After</text>
+<line x1="516" y1="92" x2="836" y2="92" stroke="#2a384a" stroke-width="1"/>
+<line x1="54" y1="247" x2="460" y2="247" stroke="#2a384a" stroke-width="1"/>
+<text x="40" y="252.0" text-anchor="end" font-size="14" font-weight="450" fill="#aebcd0">0</text>
+<line x1="54" y1="211.5" x2="460" y2="211.5" stroke="#2a384a" stroke-width="1"/>
+<text x="40" y="216.5" text-anchor="end" font-size="14" font-weight="450" fill="#aebcd0">1</text>
+<line x1="54" y1="176" x2="460" y2="176" stroke="#2a384a" stroke-width="1"/>
+<text x="40" y="181.0" text-anchor="end" font-size="14" font-weight="450" fill="#aebcd0">2</text>
+<line x1="54" y1="140.5" x2="460" y2="140.5" stroke="#2a384a" stroke-width="1"/>
+<text x="40" y="145.5" text-anchor="end" font-size="14" font-weight="450" fill="#aebcd0">3</text>
+<line x1="54" y1="105" x2="460" y2="105" stroke="#2a384a" stroke-width="1"/>
+<text x="40" y="110.0" text-anchor="end" font-size="14" font-weight="450" fill="#aebcd0">4</text>
+<text x="54.0" y="269" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">1</text>
+<text x="149.23" y="269" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">20</text>
+<text x="249.48" y="269" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">40</text>
+<text x="349.73" y="269" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">60</text>
+<text x="460.0" y="269" text-anchor="middle" font-size="14" font-weight="450" fill="#aebcd0">82</text>
+<text x="257" y="292" text-anchor="middle" font-size="15" font-weight="450" fill="#aebcd0">Page number</text>
+<polyline points="54.0,182.29 59.01,181.72 64.02,181.18 69.04,177.56 74.05,170.6 79.06,166.63 84.07,161.04 89.09,157.93 94.1,157.02 99.11,154.53 104.12,153.38 109.14,154.53 114.15,152.78 119.16,151.36 124.17,149.81 129.19,151.37 134.2,150.42 139.21,148.29 144.22,148.16 149.23,144.17 154.25,147.86 159.26,146.1 164.27,146.82 169.28,144.35 174.3,145.64 179.31,143.95 184.32,143.82 189.33,139.14 194.35,141.82 199.36,140.27 204.37,142.09 209.38,140.45 214.4,140.13 219.41,137.69 224.42,139.64 229.43,135.78 234.44,134.44 239.46,132.62 244.47,135.24 249.48,133.2 254.49,131.74 259.51,133.27 264.52,132.43 269.53,131.13 274.54,131.16 279.56,128.79 284.57,130.27 289.58,131.0 294.59,128.85 299.6,127.93 304.62,125.67 309.63,127.23 314.64,125.44 319.65,126.2 324.67,124.92 329.68,124.36 334.69,124.49 339.7,124.83 344.72,120.82 349.73,119.53 354.74,119.86 359.75,117.27 364.77,121.32 369.78,117.64 374.79,120.71 379.8,118.32 384.81,114.41 389.83,107.64 394.84,116.04 399.85,117.25 404.86,115.09 409.88,113.0 414.89,117.18 419.9,114.18 424.91,115.41 429.93,112.99 434.94,111.56 439.95,111.33 444.96,109.3 449.98,108.16 454.99,109.28 460.0,112.69" fill="none" stroke="#80baff" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M460 105.69l7 7-7 7-7-7Z" fill="#80baff"/>
+<polyline points="54.0,185.3 59.01,177.32 64.02,239.63 69.04,239.56 74.05,239.6 79.06,160.93 84.07,239.73 89.09,239.98 94.1,240.14 99.11,240.08 104.12,149.34 109.14,239.67 114.15,239.79 119.16,239.89 124.17,239.86 129.19,240.0 134.2,240.22 139.21,240.22 144.22,239.91 149.23,240.31 154.25,134.56 159.26,239.43 164.27,239.28 169.28,239.64 174.3,239.54 179.31,240.3 184.32,240.31 189.33,240.31 194.35,240.36 199.36,239.75 204.37,239.82 209.38,239.98 214.4,240.17 219.41,240.04 224.42,239.78 229.43,239.9 234.44,239.87 239.46,239.83 244.47,239.88 249.48,240.57 254.49,112.05 259.51,238.65 264.52,239.24 269.53,239.6 274.54,239.41 279.56,239.75 284.57,239.94 289.58,239.84 294.59,240.12 299.6,240.25 304.62,241.02 309.63,240.37 314.64,240.74 319.65,240.82 324.67,240.13 329.68,239.75 334.69,239.9 339.7,239.92 344.72,239.87 349.73,240.0 354.74,240.35 359.75,239.92 364.77,240.15 369.78,239.86 374.79,240.25 379.8,240.26 384.81,240.38 389.83,240.34 394.84,240.2 399.85,239.67 404.86,239.97 409.88,239.99 414.89,239.95 419.9,240.39 424.91,240.37 429.93,240.55 434.94,240.6 439.95,240.9 444.96,240.5 449.98,240.57 454.99,240.27 460.0,240.38" fill="none" stroke="#5ee7ba" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="460" cy="240.38" r="6" fill="#5ee7ba"/>
+<text x="516" y="125" text-anchor="start" font-size="17" font-weight="450" fill="#f4f7fc">Page 1</text>
+<text x="734" y="125" text-anchor="end" font-size="18" font-weight="600" fill="#80baff">1.82</text>
+<text x="836" y="125" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">1.74</text>
+<text x="516" y="161" text-anchor="start" font-size="17" font-weight="450" fill="#f4f7fc">Page 2</text>
+<text x="734" y="161" text-anchor="end" font-size="18" font-weight="600" fill="#80baff">1.84</text>
+<text x="836" y="161" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">1.96</text>
+<text x="516" y="197" text-anchor="start" font-size="17" font-weight="450" fill="#f4f7fc">Page 3</text>
+<text x="734" y="197" text-anchor="end" font-size="18" font-weight="600" fill="#80baff">1.85</text>
+<text x="836" y="197" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">0.21</text>
+<text x="516" y="233" text-anchor="start" font-size="17" font-weight="450" fill="#f4f7fc">Page 82</text>
+<text x="734" y="233" text-anchor="end" font-size="18" font-weight="600" fill="#80baff">3.78</text>
+<text x="836" y="233" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">0.19</text>
+<line x1="516" y1="242" x2="836" y2="242" stroke="#2a384a" stroke-width="1"/>
+<text x="516" y="269" text-anchor="start" font-size="17" font-weight="600" fill="#f4f7fc">All 82 pages</text>
+<text x="734" y="269" text-anchor="end" font-size="18" font-weight="600" fill="#80baff">263.51</text>
+<text x="836" y="269" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">31.75</text>
+</g>
+</svg>

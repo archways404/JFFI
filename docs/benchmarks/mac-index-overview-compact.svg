@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="600" viewBox="0 0 432 600" role="img" aria-labelledby="title description">
+<title id="title">Indexing on macOS · APFS</title>
+<desc id="description">Command Line Tools SDKs. 102,504 entries · median of 8 runs. First scan, Previous build 5.89 s, First scan, Optimized 1.02 s, Reindex, Previous build 0.81 s, Reindex, Optimized 0.51 s. System frameworks. 42,512 entries · median of 8 runs. First scan, Previous build 2.21 s, First scan, Optimized 0.43 s, Reindex, Previous build 0.38 s, Reindex, Optimized 0.27 s.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="18" y="33" text-anchor="start" font-size="20" font-weight="650" fill="#f4f7fc">Indexing on macOS · APFS</text>
+<rect x="18" y="52" width="12" height="12" rx="3" fill="#80baff"/>
+<text x="38" y="64" text-anchor="start" font-size="16" font-weight="500" fill="#f4f7fc">Previous build</text>
+<rect x="190" y="52" width="12" height="12" rx="3" fill="#5ee7ba"/>
+<text x="210" y="64" text-anchor="start" font-size="16" font-weight="500" fill="#f4f7fc">Optimized</text>
+<line x1="18" y1="84" x2="414" y2="84" stroke="#2a384a" stroke-width="1"/>
+<g id="sdk">
+<text x="18" y="120" text-anchor="start" font-size="19" font-weight="650" fill="#f4f7fc">Command Line Tools SDKs</text>
+<text x="18" y="144" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">102,504 entries · median of 8 runs</text>
+<line x1="18" y1="226" x2="414" y2="226" stroke="#2a384a" stroke-width="1"/>
+<line x1="18" y1="261" x2="414" y2="261" stroke="#2a384a" stroke-width="1"/>
+<line x1="18" y1="296" x2="414" y2="296" stroke="#2a384a" stroke-width="1"/>
+<rect x="48" y="191.000000" width="52" height="105.000000" rx="3" fill="#80baff"/>
+<text x="74" y="181" text-anchor="middle" font-size="16" font-weight="650" fill="#f4f7fc">5.89 s</text>
+<text x="117" y="322" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">First scan</text>
+<rect x="134" y="277.833455" width="52" height="18.166545" rx="3" fill="#5ee7ba"/>
+<text x="160" y="268" text-anchor="middle" font-size="16" font-weight="650" fill="#5ee7ba">1.02 s</text>
+<rect x="246" y="281.523937" width="52" height="14.476063" rx="3" fill="#80baff"/>
+<text x="272" y="272" text-anchor="middle" font-size="16" font-weight="650" fill="#f4f7fc">0.81 s</text>
+<text x="315" y="322" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">Reindex</text>
+<rect x="332" y="286.874010" width="52" height="9.125990" rx="3" fill="#5ee7ba"/>
+<text x="358" y="277" text-anchor="middle" font-size="16" font-weight="650" fill="#5ee7ba">0.51 s</text>
+</g>
+<line x1="18" y1="342" x2="414" y2="342" stroke="#2a384a" stroke-width="1"/>
+<g id="frameworks">
+<text x="18" y="378" text-anchor="start" font-size="19" font-weight="650" fill="#f4f7fc">System frameworks</text>
+<text x="18" y="402" text-anchor="start" font-size="16" font-weight="450" fill="#aebcd0">42,512 entries · median of 8 runs</text>
+<line x1="18" y1="484" x2="414" y2="484" stroke="#2a384a" stroke-width="1"/>
+<line x1="18" y1="519" x2="414" y2="519" stroke="#2a384a" stroke-width="1"/>
+<line x1="18" y1="554" x2="414" y2="554" stroke="#2a384a" stroke-width="1"/>
+<rect x="48" y="514.644989" width="52" height="39.355011" rx="3" fill="#80baff"/>
+<text x="74" y="505" text-anchor="middle" font-size="16" font-weight="650" fill="#f4f7fc">2.21 s</text>
+<text x="117" y="580" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">First scan</text>
+<rect x="134" y="546.255656" width="52" height="7.744344" rx="3" fill="#5ee7ba"/>
+<text x="160" y="536" text-anchor="middle" font-size="16" font-weight="650" fill="#5ee7ba">0.43 s</text>
+<rect x="246" y="547.259381" width="52" height="6.740619" rx="3" fill="#80baff"/>
+<text x="272" y="537" text-anchor="middle" font-size="16" font-weight="650" fill="#f4f7fc">0.38 s</text>
+<text x="315" y="580" text-anchor="middle" font-size="17" font-weight="550" fill="#f4f7fc">Reindex</text>
+<rect x="332" y="549.126629" width="52" height="4.873371" rx="3" fill="#5ee7ba"/>
+<text x="358" y="539" text-anchor="middle" font-size="16" font-weight="650" fill="#5ee7ba">0.27 s</text>
+</g>
+</g>
+</svg>

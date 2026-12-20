@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="293" viewBox="0 0 864 293" role="img" aria-labelledby="title description">
+<title id="title">Time to calculate folder size</title>
+<desc id="description">For Utilities, the median was 4.90 ms with JFFI and 29.00 ms by direct walk. For Fonts, the median was 4.72 ms with JFFI and 1.32 ms by direct walk. For Sounds, the median was 4.64 ms with JFFI and 0.07 ms by direct walk.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">Time to calculate folder size</text>
+<text x="836" y="39" text-anchor="end" font-size="17" font-weight="500" fill="#aebcd0">macOS  ·  Median time</text>
+<line x1="28" y1="62" x2="836" y2="62" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="96" text-anchor="start" font-size="17" font-weight="450" fill="#aebcd0">Folder</text>
+<text x="196" y="96" text-anchor="start" font-size="17" font-weight="450" fill="#aebcd0">Shorter is faster</text>
+<text x="534" y="96" text-anchor="end" font-size="17" font-weight="600" fill="#5ee7ba">JFFI</text>
+<text x="664" y="96" text-anchor="end" font-size="17" font-weight="600" fill="#80baff">Direct walk</text>
+<text x="836" y="96" text-anchor="end" font-size="17" font-weight="500" fill="#aebcd0">JFFI took</text>
+<text x="28" y="144" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">Utilities</text>
+<rect x="196" y="125" width="222" height="10" rx="4" fill="#233042"/><rect x="196" y="125" width="37.490" height="10" rx="4" fill="#5ee7ba"/>
+<text x="534" y="144" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">4.90 ms</text>
+<rect x="196" y="141" width="222" height="10" rx="4" fill="#233042"/><rect x="196" y="141" width="222.000" height="10" rx="4" fill="#80baff"/>
+<text x="664" y="144" text-anchor="end" font-size="18" font-weight="600" fill="#80baff">29.00 ms</text>
+<text x="836" y="144" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">24.1 ms less</text>
+<text x="28" y="202" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">Fonts</text>
+<rect x="196" y="183" width="222" height="10" rx="4" fill="#233042"/><rect x="196" y="183" width="36.166" height="10" rx="4" fill="#5ee7ba"/>
+<text x="534" y="202" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">4.72 ms</text>
+<rect x="196" y="199" width="222" height="10" rx="4" fill="#233042"/><rect x="196" y="199" width="10.090" height="10" rx="4" fill="#80baff"/>
+<text x="664" y="202" text-anchor="end" font-size="18" font-weight="600" fill="#80baff">1.32 ms</text>
+<text x="836" y="202" text-anchor="end" font-size="18" font-weight="600" fill="#ffc268">3.4 ms more</text>
+<text x="28" y="260" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">Sounds</text>
+<rect x="196" y="241" width="222" height="10" rx="4" fill="#233042"/><rect x="196" y="241" width="35.507" height="10" rx="4" fill="#5ee7ba"/>
+<text x="534" y="260" text-anchor="end" font-size="18" font-weight="600" fill="#5ee7ba">4.64 ms</text>
+<rect x="196" y="257" width="222" height="10" rx="4" fill="#233042"/><rect x="196" y="257" width="0.547" height="10" rx="4" fill="#80baff"/>
+<text x="664" y="260" text-anchor="end" font-size="18" font-weight="600" fill="#80baff">0.07 ms</text>
+<text x="836" y="260" text-anchor="end" font-size="18" font-weight="600" fill="#ffc268">4.6 ms more</text>
+</g>
+</svg>

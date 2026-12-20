@@ -1,0 +1,6 @@
+.{
+    .name = .jffi_indexer,
+    .version = "1.0.0",
+    .fingerprint = 0x1117bb65706d4d1b,
+    .paths = .{ "build.zig", "build.zig.zon", "main.zig", "index", "sync", "volumes" },
+}

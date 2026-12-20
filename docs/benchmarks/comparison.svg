@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="434" viewBox="0 0 864 434" role="img" aria-labelledby="title description">
+<title id="title">JFFI on macOS · Before and after</title>
+<desc id="description">First scan of SDKs went from 1,933.2 ms to 963.6 ms. The updated build took 50% less time. Reindex unchanged SDKs went from 1,223.1 ms to 850.3 ms. The updated build took 30% less time. Sort drive by folder size went from 832.4 ms to 462.1 ms. The updated build took 44% less time. Home · “a” after 5,000 hits went from 806.8 ms to 13.1 ms. The updated build took 98% less time. Images · first page went from 554.3 ms to 7.0 ms. The updated build took 99% less time. Home · “README” went from 535.6 ms to 1.0 ms. The updated build took &gt;99% less time.</desc>
+<rect width="100%" height="100%" rx="14" fill="#101722"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="40" text-anchor="start" font-size="23" font-weight="650" fill="#f4f7fc">JFFI on macOS · Before and after</text>
+<text x="836" y="39" text-anchor="end" font-size="17" font-weight="500" fill="#aebcd0">Median times</text>
+<line x1="28" y1="62" x2="836" y2="62" stroke="#2a384a" stroke-width="1"/>
+<text x="28" y="96" text-anchor="start" font-size="17" font-weight="450" fill="#aebcd0">Task</text>
+<text x="408" y="96" text-anchor="end" font-size="17" font-weight="600" fill="#80baff">Earlier</text>
+<text x="548" y="96" text-anchor="end" font-size="17" font-weight="600" fill="#5ee7ba">Updated</text>
+<text x="590" y="96" text-anchor="start" font-size="17" font-weight="450" fill="#aebcd0">Time saved</text>
+<text x="28" y="144" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">First scan of SDKs</text>
+<text x="408" y="144" text-anchor="end" font-size="19" font-weight="550" fill="#80baff">1,933.2 ms</text>
+<text x="548" y="144" text-anchor="end" font-size="19" font-weight="650" fill="#5ee7ba">963.6 ms</text>
+<rect x="590" y="131" width="167" height="14" rx="4" fill="#233042"/><rect x="590" y="131" width="83.756" height="14" rx="4" fill="#5ee7ba"/>
+<text x="836" y="145" text-anchor="end" font-size="21" font-weight="650" fill="#f4f7fc">50%</text>
+<text x="28" y="195" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">Reindex unchanged SDKs</text>
+<text x="408" y="195" text-anchor="end" font-size="19" font-weight="550" fill="#80baff">1,223.1 ms</text>
+<text x="548" y="195" text-anchor="end" font-size="19" font-weight="650" fill="#5ee7ba">850.3 ms</text>
+<rect x="590" y="182" width="167" height="14" rx="4" fill="#233042"/><rect x="590" y="182" width="50.902" height="14" rx="4" fill="#5ee7ba"/>
+<text x="836" y="196" text-anchor="end" font-size="21" font-weight="650" fill="#f4f7fc">30%</text>
+<text x="28" y="246" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">Sort drive by folder size</text>
+<text x="408" y="246" text-anchor="end" font-size="19" font-weight="550" fill="#80baff">832.4 ms</text>
+<text x="548" y="246" text-anchor="end" font-size="19" font-weight="650" fill="#5ee7ba">462.1 ms</text>
+<rect x="590" y="233" width="167" height="14" rx="4" fill="#233042"/><rect x="590" y="233" width="74.301" height="14" rx="4" fill="#5ee7ba"/>
+<text x="836" y="247" text-anchor="end" font-size="21" font-weight="650" fill="#f4f7fc">44%</text>
+<text x="28" y="297" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">Home · “a” after 5,000 hits</text>
+<text x="408" y="297" text-anchor="end" font-size="19" font-weight="550" fill="#80baff">806.8 ms</text>
+<text x="548" y="297" text-anchor="end" font-size="19" font-weight="650" fill="#5ee7ba">13.1 ms</text>
+<rect x="590" y="284" width="167" height="14" rx="4" fill="#233042"/><rect x="590" y="284" width="164.289" height="14" rx="4" fill="#5ee7ba"/>
+<text x="836" y="298" text-anchor="end" font-size="21" font-weight="650" fill="#f4f7fc">98%</text>
+<text x="28" y="348" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">Images · first page</text>
+<text x="408" y="348" text-anchor="end" font-size="19" font-weight="550" fill="#80baff">554.3 ms</text>
+<text x="548" y="348" text-anchor="end" font-size="19" font-weight="650" fill="#5ee7ba">7.0 ms</text>
+<rect x="590" y="335" width="167" height="14" rx="4" fill="#233042"/><rect x="590" y="335" width="164.880" height="14" rx="4" fill="#5ee7ba"/>
+<text x="836" y="349" text-anchor="end" font-size="21" font-weight="650" fill="#f4f7fc">99%</text>
+<text x="28" y="399" text-anchor="start" font-size="18" font-weight="550" fill="#f4f7fc">Home · “README”</text>
+<text x="408" y="399" text-anchor="end" font-size="19" font-weight="550" fill="#80baff">535.6 ms</text>
+<text x="548" y="399" text-anchor="end" font-size="19" font-weight="650" fill="#5ee7ba">1.0 ms</text>
+<rect x="590" y="386" width="167" height="14" rx="4" fill="#233042"/><rect x="590" y="386" width="166.686" height="14" rx="4" fill="#5ee7ba"/>
+<text x="836" y="400" text-anchor="end" font-size="21" font-weight="650" fill="#f4f7fc">&gt;99%</text>
+</g>
+</svg>

@@ -1,0 +1,4 @@
+ALTER TABLE roots ADD COLUMN volume_id BLOB;
+ALTER TABLE roots ADD COLUMN mount_path BLOB;
+ALTER TABLE roots ADD COLUMN online INTEGER NOT NULL DEFAULT 1;
+CREATE UNIQUE INDEX roots_volume ON roots(volume_id) WHERE volume_id IS NOT NULL;
