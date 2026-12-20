@@ -6,8 +6,8 @@
 </p>
 <h1 align="center">JFFI</h1>
 <p align="center">
-  <strong>Find a file in a jiffy.</strong><br>
-  A native file explorer for Windows and macOS that remembers what’s on your unplugged drives.
+  <strong>Just Find Files Instantly</strong><br>
+  A native file explorer for Windows and macOS. Search indexed drives even when they’re unplugged.
 </p>
 <p align="center">
   <a href="docs/releases.md#version-and-build-number"><img src="docs/badges/version.svg" alt="Source version and build number"></a>
@@ -17,43 +17,105 @@
 </p>
 <p align="center">
   <a href="#first-launch">Get started</a> ·
+  <a href="#search-examples">Search examples</a> ·
+  <a href="#screenshots">Screenshots</a> ·
   <a href="#benchmarks">Benchmarks</a> ·
-  <a href="docs/screenshots/windows-demo.gif">Watch the demo</a> ·
   <a href="docs/guide.md">Guide</a> ·
   <a href="#development-setup">Build</a>
 </p>
 
-![JFFI on Windows showing the Tides gallery with Blue harbour selected, an image preview and file details](docs/screenshots/windows-details.webp)
-
-**JFFI** stands for **Just Find Files Instantly**. Browse folders right away or index the drives you want to search. JFFI keeps filenames, paths, sizes and dates in a local database. Sync follows changes as you work. Turn on [Include offline drives](docs/guide.md#search-an-offline-drive) to find which drive holds a file, then reconnect it to open it.
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/screenshots/windows-details.webp">
+  <img src="docs/screenshots/windows-demo.gif" width="100%" alt="JFFI on Windows showing 20 pictures, a full preview of Blue harbour and five filenames matching coast">
+</picture>
+<p align="center">
+  Browse 20 images, preview <em>Blue harbour</em> and type <code>coast</code> to narrow the gallery to five matches.<br>
+  <a href="docs/screenshots/windows-demo.gif">Watch the 8-second GIF</a> ·
+  <a href="docs/screenshots/windows-details.webp">Open the full-size screenshot</a>
+</p>
 
 ## First launch
 
-Start with a package from **Releases** or [build from source](#development-setup). Check the release notes and [verify your download](docs/signing.md#verify-a-download). Early builds may be unsigned on Windows or ad hoc signed on macOS.
+Check [Releases](https://github.com/archways404/JFFI/releases) for a package or [build from source](#development-setup). Read the release notes and [verify your download](docs/signing.md#verify-a-download). Early builds may be unsigned on Windows or ad hoc signed on macOS.
 
 | Platform | Installation |
 | --- | --- |
 | Windows x64 | Extract the ZIP. Keep `jffi.exe` and `jffi-engine.exe` together and open `jffi.exe`. |
-| macOS on Apple Silicon | Open the disk image, drag **JFFI** into **Applications** and open it there. Review [Full Disk Access](docs/guide.md#full-disk-access-on-macos). |
+| macOS on Apple Silicon | Drag **JFFI** from the disk image into **Applications**. Review [Full Disk Access](docs/guide.md#full-disk-access-on-macos) before choosing drives. |
 
-Choose a theme, select drives and start indexing, or choose **Set up later**. Sync can keep running after you close the window. [Manage drives and sync](docs/guide.md#drive-management-and-sync) · [Upgrade from pHiLr](docs/guide.md#upgrading-from-philr) · [Troubleshooting](docs/troubleshooting.md)
+- **Browse right away.** Choose **Set up later** to open a folder without scanning a drive.
+- **Search across drives.** Select the drives you want and choose **Start indexing**. You can also add individual folders later in **Settings → Indexing**.
+- **Keep results current.** Sync starts automatically for each indexed drive and keeps working after you close the window. Click **Sync active** in the status bar to pause it.
 
-Press <kbd>Ctrl</kbd> + <kbd>F</kbd> on Windows or <kbd>⌘</kbd> + <kbd>F</kbd> on Mac. Try `coast ext:jpg` for photos, `"budget final"` for a phrase or `report modified:7d` for recent reports. Save searches you use often. Press <kbd>Space</kbd> to preview a result.
+JFFI stores names, paths, types, sizes and dates in a [local index](docs/guide.md#local-files). File contents and previews stay out of the database. [Sync](docs/guide.md#drive-management-and-sync) tracks changes on this computer without uploading or copying your files.
 
-<details>
-<summary><strong>See search, previews and the transparency switch</strong></summary>
+## Search examples
 
-![JFFI opening Blue harbour, previewing it and filtering the gallery by typing coast](docs/screenshots/windows-demo.gif)
+Press <kbd>Ctrl</kbd> + <kbd>F</kbd> on Windows or <kbd>⌘</kbd> + <kbd>F</kbd> on macOS. Choose **This folder and subfolders** or **All indexed locations**. Search matches filenames, and you can combine words with filters.
 
-Under **Settings → Appearance**, turn **Frosted glass** off for a solid window. Turn it back on to restore your last setting. The Windows samples use Mint and Clear (38%). The default is Graphite and Balanced (24%).
+| What you remember | Type | What matches |
+| --- | --- | --- |
+| Part of a photo’s name | `coast ext:jpg` | JPGs with “coast” anywhere in the name |
+| Two words in order | `"budget final" ext:pdf` | PDFs with the exact phrase “budget final” |
+| A large video export | `ext:mov size:>=40MB` | MOV files of at least 40 MB |
+| A report you edited recently | `report modified:7d` | Names containing “report” changed in the last seven calendar days |
+| An approximate spelling | `bugdet` | `Budget.pdf` with **Fuzzy matching** enabled |
 
-| Frosted glass on | Frosted glass off |
+Press <kbd>Enter</kbd> to select the first result and <kbd>Space</kbd> to preview it. Click **Location** to open its folder. Use the bookmark in the search box to [save a search](docs/guide.md#save-a-search). A saved `modified:7d` search checks the most recent seven days every time you open it.
+
+### Which drive has my file?
+
+If you indexed your external drives before unplugging them, you can still look up a file. Choose **All indexed locations**, reopen the search menu and turn on **Include offline drives**. The **Location** column shows the last known path. Reconnect that drive to preview, open or edit the file.
+
+[Search and filters](docs/guide.md#search-and-filters) · [Offline drives](docs/guide.md#search-an-offline-drive) · [Keyboard shortcuts](docs/guide.md#keyboard-shortcuts)
+
+## Screenshots
+
+Explore the *Tides* sample project on Windows and macOS. Open a screenshot for a closer look.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/screenshots/windows-details.webp"><img src="docs/screenshots/windows-details.webp" width="100%" alt="Blue harbour selected in the Tides gallery with a preview, dimensions and file size in the details pane"></a>
+      <br><b>Gallery and details · Windows</b><br>
+      Select a photo to check its dimensions and file size. Press <kbd>Space</kbd> for a <a href="docs/screenshots/windows-preview.webp">full preview</a>.
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/screenshots/split-view-light.webp"><img src="docs/screenshots/split-view-light.webp" width="100%" alt="The Tides project in the left pane and a gallery of photos in the right pane"></a>
+      <br><b>Split view · macOS</b><br>
+      Press <kbd>F3</kbd> to <a href="docs/guide.md#work-in-two-folders">open a second pane</a>. Each side has its own tabs, search and view.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/screenshots/windows-search.webp"><img src="docs/screenshots/windows-search.webp" width="100%" alt="Five photos matching coast in the Windows gallery, with the selected image on the right"></a>
+      <br><b>Search results · Windows</b><br>
+      Compare thumbnails or switch to Details to see each file’s location and sort by date or size.
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/screenshots/storage-dark.webp"><img src="docs/screenshots/storage-dark.webp" width="100%" alt="Storage analysis ranks Footage first by size, followed by Field recordings"></a>
+      <br><b>Storage · macOS</b><br>
+      Right-click an indexed folder and choose <a href="docs/guide.md#storage">Analyze storage</a>. Open the biggest folder and select <b>Largest files</b> to see what’s taking up space.
+    </td>
+  </tr>
+</table>
+
+### Working with files
+
+- **[Preview without opening another app](docs/guide.md#previews-and-file-details).** Page through a PDF, play a video, inspect a CSV as a table or browse a ZIP without extracting it.
+- **[Rename a batch](docs/guide.md#batch-rename).** Select files in one folder and press <kbd>F2</kbd>. Preview the names before numbering the files, adding a prefix or replacing text.
+- **[Copy between folders](docs/guide.md#copying-and-moving-files).** With two indexed folders open in split view, use <kbd>Shift</kbd> + <kbd>F5</kbd> to copy or <kbd>Shift</kbd> + <kbd>F6</kbd> to move the selection to the other pane.
+- **[Return to a project](docs/guide.md#dashboard).** Pin folders, files and saved searches to Dashboard. Enable **Reopen folder tabs** to restore your panes on the next launch.
+
+### Window transparency
+
+Open **Settings → Appearance** to choose Dark, Light or System, pick an accent and adjust **Frosted glass**. The Windows screenshots below use Mint. Turn the effect off for a solid window and back on to restore your previous setting.
+
+| Frosted glass on · Clear (38%) | Frosted glass off |
 | :---: | :---: |
-| [![Mint accent and Clear transparency](docs/screenshots/windows-glass.webp)](docs/screenshots/windows-glass.webp) | [![Same settings with Frosted glass disabled](docs/screenshots/windows-solid.webp)](docs/screenshots/windows-solid.webp) |
+| [![Mint accent and Clear transparency over a blue landscape](docs/screenshots/windows-glass.webp)](docs/screenshots/windows-glass.webp) | [![The same settings with a solid background and Frosted glass switched off](docs/screenshots/windows-solid.webp)](docs/screenshots/windows-solid.webp) |
 
-[Windows captures and generation script](docs/media.md) · [macOS gallery and themes](docs/gallery.md) · [Keyboard shortcuts](docs/guide.md#keyboard-shortcuts)
-
-</details>
+The defaults are Dark, Graphite and Balanced (24%). [Compare macOS themes](docs/gallery.md#themes) · [View the macOS gallery](docs/gallery.md) · [Capture the Windows demo](docs/media.md)
 
 ## Benchmarks
 
@@ -72,7 +134,9 @@ We timed **Enter to the first captured frame with all eight expected filenames**
 
 ## Development setup
 
-The desktop app uses Rust and GPUI. A Zig engine maintains the SQLite index. Install Python 3.11.4+, [rustup](https://rustup.rs/) and the [platform build tools](docs/development.md#build-and-test). Run one command from the project folder.
+The desktop app uses Rust and GPUI. A separate Zig engine maintains the SQLite index. JFFI sorts and filters the full set of matches, then loads results in pages so it can draw the visible rows first.
+
+Install Python 3.11.4+, [rustup](https://rustup.rs/) and the [platform build tools](docs/development.md#build-and-test). Run one command from the project folder.
 
 | Platform | Build | Open |
 | --- | --- | --- |
@@ -80,6 +144,8 @@ The desktop app uses Rust and GPUI. A Zig engine maintains the SQLite index. Ins
 | Apple Silicon Mac | `sh build.sh` | `gpui/target/release/JFFI.app` |
 
 The first build downloads and verifies Zig and SQLite if needed. For a separate test profile, see the [development guide](docs/development.md#isolated-development-profile). Maintainers run tests locally before merging [from the command line](docs/releases.md#merge-locally) or [on GitHub](docs/releases.md#merge-on-github).
+
+[User guide](docs/guide.md) · [Upgrade from pHiLr](docs/guide.md#upgrading-from-philr) · [Troubleshooting](docs/troubleshooting.md)
 
 [Architecture](docs/architecture.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Release process](docs/releases.md)
 
