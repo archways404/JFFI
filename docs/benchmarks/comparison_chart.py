@@ -3,7 +3,7 @@
 import math
 from statistics import median
 
-from chart_common import BLUE, GOLD, INK, MINT, MUTED, bar, label, line, svg
+from chart_common import BLUE, GOLD, GRID, INK, MINT, MUTED, TRACK, bar, label, line, svg
 from windows_folders import COMPARISON
 from windows_navigation import APPS, order
 
@@ -20,6 +20,23 @@ COLORS = {
     "indexed": MINT, "live": "#a7e5d7", "explorer": BLUE,
     "files": "#b2b9e8", "arke": "#e9abdf", "rustyfiles": GOLD,
 }
+LIGHT_FILLS = {
+    INK: "#1f2328", MUTED: "#52606d", TRACK: "#e5eaf0",
+    MINT: "#007552", COLORS["live"]: "#236865", BLUE: "#0969da",
+    COLORS["files"]: "#545a9e", COLORS["arke"]: "#953e85", GOLD: "#905600",
+}
+
+
+def light_theme():
+    """Keep the original dark-theme colors as the fallback for static SVG viewers."""
+    return "\n".join([
+        "<style>",
+        "@media (prefers-color-scheme: light) {",
+        *(f'  [fill="{dark}"] {{ fill: {light}; }}' for dark, light in LIGHT_FILLS.items()),
+        f'  [stroke="{GRID}"] {{ stroke: #d1d9e0; }}',
+        "}",
+        "</style>",
+    ])
 
 
 def statistics(data):
@@ -52,6 +69,7 @@ def chart(data, *, compact=False):
     title = "Opening a folder with 100,000 files"
     left, right = (18, 414) if compact else (28, 836)
     parts = [
+        light_theme(),
         label(left, 61 if compact else 70, "Enter to eight visible names", 16, MUTED),
         label(right, 61 if compact else 70, "Lower is faster", 16, MUTED, 500, "end"),
         line(left, 80 if compact else 92, right, 80 if compact else 92),
@@ -89,4 +107,5 @@ def chart(data, *, compact=False):
     note = f"Median of {data['rounds']} {focus} opens · Warm caches"
     parts.append(label(left if compact else right, foot + (56 if compact else 30),
                        note, 15, MUTED, 500, "start" if compact else "end"))
-    return svg(title, " ".join(description), foot + (76 if compact else 52), parts, compact=compact)
+    return svg(title, " ".join(description), foot + (76 if compact else 52), parts,
+               compact=compact, transparent=True)

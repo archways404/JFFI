@@ -132,6 +132,15 @@ We timed **Enter to the first captured frame with all eight expected filenames**
 
 [Methods, all folder sizes and raw data](docs/benchmarks/comparison.md) · [Earlier Windows and Mac tests](docs/benchmarks/history.md)
 
+### Scrolling above 300 FPS
+
+In an [earlier Windows 11 test](docs/benchmarks/windows.md#drawing-results-and-scrolling), JFFI reached a median of **301.8 displayed FPS** while scrolling through 3,000 files in an indexed folder. All three six-second runs averaged over 300 FPS on a Radeon RX 9070 XT with a 360 Hz display. A later build recorded **275.3 FPS** in the same test and **268.7 FPS** while scrolling through 3,000 search results.
+
+At 300 FPS, JFFI has about **3.3 ms per frame**. It limits how much work each scroll step needs.
+
+- **Draw the visible rows.** Fixed row heights let JFFI calculate which rows fit on screen. GPUI draws those rows on the GPU. The later build requested at most 19 rows per layout.
+- **[Read ahead](docs/development.md#scrolling-through-indexed-results).** A background worker fetches nearby rows as you scroll. JFFI releases distant rows, so the list and its buffer held at most 546 of the 3,000 entries in that test.
+
 ## Development setup
 
 The desktop app uses Rust and GPUI. A separate Zig engine maintains the SQLite index. JFFI sorts and filters the full set of matches, then loads results in pages so it can draw the visible rows first.

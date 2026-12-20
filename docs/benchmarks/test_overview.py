@@ -357,6 +357,31 @@ class Overview(unittest.TestCase):
 
 
 class DisplayedFrames(unittest.TestCase):
+    def test_readme_scrolling_rates_match_the_recorded_builds(self):
+        home = (HERE.parents[1] / "README.md").read_text(encoding="utf-8")
+        home = home.split("### Scrolling above 300 FPS\n")[1].split("\n## ")[0]
+        earlier = RELEASE["previous_ui"]["display"]
+        later = RELEASE["display"]
+        for key in ("tool", "gpu", "resolution", "refresh_hz", "sample_seconds"):
+            self.assertEqual(earlier[key], later[key])
+        self.assertIn(f'{earlier["refresh_hz"]} Hz', home)
+        self.assertIn(earlier["gpu"].removeprefix("AMD "), home)
+        for data, mode in ((earlier, "indexed"), (later, "indexed"), (later, "search")):
+            runs = [r for r in data["runs"] if r["mode"] == mode]
+            self.assertEqual(len(runs), 3)
+            self.assertEqual({r["fixture_rows"] for r in runs}, {3000})
+            self.assertEqual({len(r["displayed_per_second"]) for r in runs}, {data["sample_seconds"]})
+            rates = [sum(r["displayed_per_second"]) / data["sample_seconds"] for r in runs]
+            if data is earlier:
+                self.assertGreater(min(rates), 300)
+                self.assertIn(f"{rates[0]:.1f}, {rates[1]:.1f} and {rates[2]:.1f} displayed FPS", METHOD)
+                self.assertIn(f"**{median(rates):.1f} FPS**", METHOD)
+                self.assertIn(f"**{median(rates):.1f} displayed FPS**", home)
+            else:
+                self.assertIn(f"**{median(rates):.1f} FPS**", home)
+                self.assertIn(f'at most {max(r["max_visible_rows"] for r in runs)} rows', home)
+                self.assertIn(f'at most {max(r["peak_resident_rows"] for r in runs)} of the 3,000', home)
+
     def test_rates_from_one_second_counts(self):
         data = RELEASE["display"]
         self.assertEqual(data["sample_seconds"], frames.SECONDS)

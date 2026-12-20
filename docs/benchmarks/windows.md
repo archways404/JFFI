@@ -76,7 +76,11 @@ Each run covered about 37,480 pixels. Layout requested at most 19 rows at a time
 | Indexed folder | 546 | 348 | 0.93 ms | 2.07 ms |
 | Search results | 546 | 348 | 1.13 ms | 4.21 ms |
 
-These counts cover the list and its read-ahead buffer. Explicit selections can retain additional entries. The in-memory control deliberately held all 10,000 rows. The previous measurements at `fcc2264` recorded 285 displayed FPS in search and 3.90 ms per search edit at the median. The earlier `1e5f976` samples remain under `previous_ui`. These runs were taken at different times, so system load can also affect the difference.
+These counts cover the list and its read-ahead buffer. Explicit selections can retain additional entries. The in-memory control deliberately held all 10,000 rows. The previous measurements at `fcc2264` recorded 285 displayed FPS in search and 3.90 ms per search edit at the median.
+
+In the same 3,000-file indexed folder test, the earlier build `1e5f976` averaged **302.5, 301.8 and 300.2 displayed FPS** across three runs. The median was **301.8 FPS**. We tested `1e5f976` and `4193a2f` with a 1,120 × 716 viewport on a Radeon RX 9070 XT driving a 2,560 × 1,440 display at 360 Hz. System load can vary between runs.
+
+To reproduce the rates from the [recorded samples](windows-release.json), use `previous_ui.display.runs` for `1e5f976` and `display.runs` for `4193a2f`. Select runs with `mode` set to `indexed`, sum each run’s six `displayed_per_second` counts and divide by six. Take the median of those three rates before rounding. PresentMon counts frames that reached the display. The app’s render callbacks are recorded separately.
 
 For the [folder refresh graph](refresh-overview.svg) at `4193a2f`, we ran [the two folder workloads](windows_changes.py) three times each. We alternated which one ran first. Each run added and removed batches of eight files, discarded one warm-up pair and recorded 12 pairs. The clock starts when the last file closes or is removed. It stops at the first correct CPU paint. Indexed folders went through the sync worker and SQLite. These were folder-level tests with standard permissions. They do not measure journal replay after downtime.
 

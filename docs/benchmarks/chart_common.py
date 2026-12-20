@@ -193,8 +193,9 @@ def visibility_summary(batches, other, key, poll, y):
     return parts, f"Medians were {left} and {right}. {note}."
 
 
-def svg(title, description, height, elements, *, compact=False):
+def svg(title, description, height, elements, *, compact=False, transparent=False):
     width = 432 if compact else WIDTH
+    background = [] if transparent else ['<rect width="100%" height="100%" rx="14" fill="#101722"/>']
     return "\n".join(
         [
             (
@@ -203,7 +204,7 @@ def svg(title, description, height, elements, *, compact=False):
             ),
             f'<title id="title">{escape(title)}</title>',
             f'<desc id="description">{escape(description)}</desc>',
-            '<rect width="100%" height="100%" rx="14" fill="#101722"/>',
+            *background,
             (
                 '<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" '
                 'style="font-variant-numeric:tabular-nums">'

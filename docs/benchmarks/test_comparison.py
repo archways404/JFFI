@@ -117,6 +117,21 @@ class PublishedResults(unittest.TestCase):
                 chart.statistics(data)
         self.assertEqual(builds[0], builds[1])
 
+    def test_navigation_charts_have_only_bar_rectangles_and_adapt_to_light_pages(self):
+        import xml.etree.ElementTree as ET
+        import comparison_chart as chart
+
+        data = self.read("navigation")
+        for compact in (True, False):
+            root = ET.fromstring(chart.chart(data, compact=compact))
+            self.assertEqual(len(root.findall(".//{*}rect")), 2 * len(nav.APPS))
+            style = root.findtext(".//{*}style")
+            self.assertIn("@media (prefers-color-scheme: light)", style)
+            for attr in ("fill", "stroke"):
+                colors = {node.get(attr) for node in root.iter() if attr in node.attrib}
+                for color in colors:
+                    self.assertIn(f'[{attr}="{color}"]', style)
+
     def test_readme_uses_unrounded_medians_and_bars_share_a_zero_baseline(self):
         import xml.etree.ElementTree as ET
         import comparison_chart as chart
